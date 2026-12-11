@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en" data-type="service" data-radius="soft" data-buttons="tonal" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ITChichakyan: software development and support for US businesses</title>
+<meta name="description" content="Armen Chichakyan builds, tests and supports web, mobile and server software from Yerevan, under a written agreement and invoiced in US dollars.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ITChichakyan: software development and support for US businesses">
+<meta property="og:description" content="Development, testing and technical support from Yerevan, Armenia, invoiced in US dollars.">
+<meta property="og:image" content="https://itchichakyan.com/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#c3d7e5">
+<link rel="canonical" href="https://itchichakyan.com/">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #c3d7e5; --p-surface: #d0e0eb; --p-ink: #141414; --p-muted: #4a5068;
+  --p-accent: #0f5257; --p-accent-ink: #ffffff; --p-action: #0f5257; --p-action-ink: #ffffff;
+  --p-inv-bg: #141414; --p-inv-surface: #1e1f20; --p-inv-ink: #c3d7e5; --p-inv-muted: #808b94;
+  --p-inv-accent: #c3d7e5; --p-inv-accent-ink: #141414; --p-inv-action: #c3d7e5; --p-inv-action-ink: #141414;
+  --font-display: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-text: "Schibsted Grotesk", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.035em;
+  --display-tracking-xl: -0.042em;
+  --ly-scale: 0.98;
+}
+/* below 1024 the splits stack.
+   #services: one screen; on a tablet the rows run in two columns so the photograph (.frame--fill) keeps
+   a real share of the screen; on a phone two screens, the photograph taking what the rows leave.
+   #questions: two screens on a tablet as .g2 does it (row 1 the words and Yerevan, row 2 the answers);
+   on a phone two screens, the photograph after the answers. */
+/* 1024 to 1279 (1024x768): the list beside the photograph runs past one screen, so two screens: the h2 and the
+   rows in two columns on the first, the photograph across the .wrap on the second, --padt under its top */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  #services { --h: 2; }
+  #services .grid { display: contents; }
+  #services .rows { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gutter); align-content: start; }
+  #services .rows > li:nth-child(2) { padding-top: 0; }
+  #services .frame { margin-top: auto; flex: none; height: calc(100svh - var(--padt) - var(--padb)); }
+}
+/* a short laptop screen (1366x768): a section grows past its screen rather than lay its last rows under the next */
+@media (min-width: 1280px) and (max-height: 859px) {
+  main > section.section:not([data-moment]) { height: auto; min-height: 100svh; }
+  main > section.section:not([data-moment]) > .wrap { height: auto; }
+  main > section.section .grid.fill { flex: 1 0 auto; }
+}
+@media (min-width: 640px) and (max-width: 1023px) {
+  #services .rows { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gutter); align-content: start; }
+  #services .rows > li:nth-child(2) { padding-top: 0; }
+  #questions { --h: 2; }
+  #questions > .wrap { display: grid; grid-template-rows: minmax(0, 1fr) minmax(0, 1fr); row-gap: calc(var(--padt) + var(--padb) + var(--bar)); }
+  #questions .grid { display: contents; }
+  #questions .q-side { display: flex; flex-direction: column; min-height: 0; }
+  #questions .q-side > .frame { flex: 1 1 0; min-height: 0; --ratio: 0px; }
+  #questions .faq { align-self: start; }
+}
+/* a phone has no action bar here, so the bar keeps the name and the menu, as system.css does with one: the main
+   action sits in the hero, the menu sheet and the close (copy.md rule 5) */
+@media (max-width: 639px) {
+  .nav:not(.is-open) .nav__actions { display: none; }
+  .nav:not(.is-open) .nav__actions + .nav__toggle { margin-left: auto; }
+}
+@media (max-width: 639px) {
+  #services, #questions { --hm: 2; }
+  #questions .grid, #questions .q-side { display: contents; }
+  #questions .faq { margin-top: var(--s-7); }
+  #questions .q-side > .frame { order: 1; margin-top: var(--s-7); flex: 1 1 auto; min-height: 256px; --ratio: 0px; }
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/photo-chapters/moment.js">
+</head>
+<body>
+<!-- type: service (an IT contractor: development, testing, support; site-kind other)
+     deal: hero photo, nav nav-mega, close close-photo, footer footer-columns (footer-visit dealt first, re-dealt: no door to visit),
+     rhythm dark-band (the process chapters), buttons tonal, mark initial; palette swap-pastels (cool putty ground of
+     screen-lit rooms, a deep teal accent: reads as engineering), type schibsted
+     moments: photo-chapters in #process
+     Photographs: every frame is a stand-in from Wikimedia Commons until Armen supplies his own. -->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top"><span class="mark mark--initial" aria-hidden="true">I</span>ITChichakyan</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item">
+        <a class="nav__link" href="#services">Services <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-3">
+              <p class="t-label">Build</p>
+              <a href="#services">Development<span>Web, mobile and server apps</span></a>
+              <a href="#services">Maintenance<span>Fixes, updates, migrations</span></a>
+            </div>
+            <div class="menu-col span-3">
+              <p class="t-label">Check</p>
+              <a href="#services">Testing and QA<span>Test plans, regression, load</span></a>
+              <a href="#services">Security review<span>Code and configuration</span></a>
+            </div>
+            <div class="menu-col span-3">
+              <p class="t-label">Run</p>
+              <a href="#services">Technical support<span>Monitoring and incidents</span></a>
+              <a href="#services">Consulting<span>Architecture and estimates</span></a>
+            </div>
+            <a class="menu-card span-3" href="#process">
+              <div class="panel"><img loading="lazy" decoding="async" class="frame__img" src="assets/img/photo-f97505111-500.jpg" alt="Copper tracks on a green circuit board" width="500" height="375" data-source="stand-in" data-subject="circuit board"></div>
+              <span class="t-card">Steps from request to support</span>
+              <span class="t-small muted">Scope, build, accept, support</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#process">Process</a></div>
+      <div class="nav__item"><a class="nav__link" href="#questions">Terms</a></div>
+      <div class="nav__item"><a class="nav__link" href="#contact">Contact</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="mailto:armen@itchichakyan.com?subject=Estimate%20request">Request an estimate</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--photo" data-enter data-calm="right" aria-labelledby="hero-h">
+    <img class="hero__bg" src="assets/img/photo-f99618818.jpg" srcset="assets/img/photo-f99618818-500.jpg 500w, assets/img/photo-f99618818-960.jpg 960w, assets/img/photo-f99618818-1280.jpg 1280w, assets/img/photo-f99618818.jpg 1920w" sizes="(max-width: 639px) 188vw, 100vw" width="1920" height="1280" alt="Hands typing on a laptop with source code on the screen" style="--ly-pos: 30% 50%; --ly-pos-phone: 35% 50%" fetchpriority="high" decoding="async" data-phone-fill data-source="stand-in" data-subject="developer at work">
+    <div class="wrap"><div class="hero-text">
+      <div class="hero__text">
+        <h1 id="hero-h">Development for US companies</h1>
+        <p class="hero__lead">Armen Chichakyan builds, tests and supports web, mobile and server software from Yerevan, Armenia, under a written agreement, invoiced in US dollars.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="mailto:armen@itchichakyan.com?subject=Estimate%20request">Request an estimate<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="services" aria-labelledby="services-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="services-h">IT services. <span class="muted">Each starts with a statement of work.</span></h2></div>
+      <div class="grid grid--top fill">
+        <ul class="rows span-5">
+          <li><span class="rows__name">Software development</span><p>Web, mobile and server apps, API integrations.</p></li>
+          <li><span class="rows__name">Maintenance</span><p>Fixes, updates and migrations of software you run.</p></li>
+          <li><span class="rows__name">Testing and QA</span><p>Test plans, automated tests, regression and load.</p></li>
+          <li><span class="rows__name">Technical support</span><p>Monitoring and incident response in agreed hours.</p></li>
+          <li><span class="rows__name">Security review</span><p>Code and configuration checks, with your consent.</p></li>
+          <li><span class="rows__name">Consulting</span><p>Architecture, tools, estimates and due diligence.</p></li>
+        </ul>
+        <div class="frame frame--photo frame--fill span-6 start-7">
+          <img class="frame__img" src="assets/img/photo-f102159114.jpg" srcset="assets/img/photo-f102159114-500.jpg 500w, assets/img/photo-f102159114-960.jpg 960w, assets/img/photo-f102159114.jpg 1280w" sizes="(max-width: 639px) 260vw, (max-width: 1279px) 100vw, 50vw" width="1280" height="853" alt="A laptop with a stylesheet open in a code editor" loading="lazy" decoding="async" data-source="stand-in" data-subject="code on a laptop">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-inverse" id="process" data-moment="photo-chapters" aria-labelledby="process-h">
+    <div class="wrap mo-ph">
+      <div class="mo-ph__head"><h2 id="process-h">Steps from request to support</h2><p>You describe the task. I reply with a statement of work you can sign, and nothing starts without one.</p></div>
+      <ol class="mo-ph__list">
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><img loading="lazy" decoding="async" src="assets/img/photo-f184883534.jpg" srcset="assets/img/photo-f184883534-500.jpg 500w, assets/img/photo-f184883534-960.jpg 960w, assets/img/photo-f184883534.jpg 1280w" sizes="(max-width: 639px) 200vw, 1280px" alt="Close view of a black computer keyboard" width="1280" height="859" data-source="stand-in" data-subject="keyboard"></figure>
+          <h3>Scope and price</h3>
+          <p>Within five business days of your request you get a statement of work: scope, deadline, and a fixed price or an hourly rate.</p>
+        </li>
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><img loading="lazy" decoding="async" src="assets/img/photo-f61807001.jpg" srcset="assets/img/photo-f61807001-500.jpg 500w, assets/img/photo-f61807001-960.jpg 960w, assets/img/photo-f61807001.jpg 1280w" sizes="(max-width: 639px) 200vw, 1280px" alt="Lines of colour-coded source code on a dark screen" width="1280" height="853" data-source="stand-in" data-subject="source code"></figure>
+          <h3>Build and test</h3>
+          <p>Code goes to your repository with its tests. Hourly work comes with a report of hours per task, and you hear early about anything that moves a deadline.</p>
+        </li>
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><img loading="lazy" decoding="async" src="assets/img/photo-f20337579.jpg" srcset="assets/img/photo-f20337579-500.jpg 500w, assets/img/photo-f20337579-960.jpg 960w, assets/img/photo-f20337579.jpg 1280w" sizes="(max-width: 639px) 200vw, 1280px" alt="Network cables plugged into a switch in a server rack" width="1280" height="853" data-source="stand-in" data-subject="server rack"></figure>
+          <h3>Accept and support</h3>
+          <p>You have five business days to accept. Defects found in the first 30 days are fixed free; support after that is agreed in writing.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="questions" aria-labelledby="questions-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-5 stack-6 q-side">
+          <div class="stack-4">
+            <h2 id="questions-h">Terms and questions</h2>
+            <p class="t-lead">These are the terms of the standard agreement. A statement of work can change any of them, in writing.</p>
+          </div>
+          <div class="frame frame--photo frame--split">
+            <img class="frame__img" src="assets/img/photo-f32500984-960.jpg" srcset="assets/img/photo-f32500984-500.jpg 500w, assets/img/photo-f32500984-960.jpg 960w" sizes="(max-width: 639px) 200vw, (max-width: 1023px) 150vw, 40vw" width="960" height="640" alt="Mount Ararat behind the Yerevan skyline" loading="lazy" decoding="async" data-source="stand-in" data-subject="Yerevan">
+          </div>
+        </div>
+        <div class="faq span-6 start-7">
+          <div class="faq__item"><h3>How do pricing and billing work?</h3><p>Monthly, in US dollars, by bank transfer to Armenia. Fixed-price work is billed per accepted stage, hourly work with a report of hours. Invoices are due in 15 days.</p></div>
+          <div class="faq__item"><h3>Who owns the code after development?</h3><p>You do, once it is paid for. Tools and libraries I had before stay mine, and you get a permanent licence to use them in your product.</p></div>
+          <div class="faq__item"><h3>Where is the development work done?</h3><p>In Yerevan, Armenia, UTC+4. Nothing is done in the United States unless a statement of work says so. US tax forms are provided on request.</p></div>
+          <div class="faq__item"><h3>How do you handle data security?</h3><p>Everything you share stays confidential for three years after the agreement ends, and source code for as long as it is secret. Personal data is handled only on your written instructions.</p></div>
+          <div class="faq__item"><h3>Can we stop development or support?</h3><p>Yes. Either side can end the agreement or a statement of work with 30 days’ written notice. You pay for the work done up to that day.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--photo">
+      <div class="section-head--split">
+        <div><h2 id="close-h">Send the task for an estimate</h2><p class="t-lead">A statement of work with scope, deadline and price within five business days.</p></div>
+        <a class="btn btn--primary" href="mailto:armen@itchichakyan.com?subject=Estimate%20request">Request an estimate<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <div class="close__media"><img src="assets/img/photo-f6212692-960.jpg" srcset="assets/img/photo-f6212692-500.jpg 500w, assets/img/photo-f6212692-960.jpg 960w" sizes="(max-width: 639px) 170vw, 100vw" width="960" height="640" alt="Rows of server cabinets in a data centre hall" loading="lazy" decoding="async" data-source="stand-in" data-subject="data centre"></div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><span class="mark mark--initial" aria-hidden="true">I</span>ITChichakyan</a>
+          <p class="footer__lede">Software development, testing and support.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Services</h3><ul><li><a href="#services">Development</a></li><li><a href="#services">Testing</a></li><li><a href="#services">Support</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Process</h3><ul><li><a href="#process">Scope and price</a></li><li><a href="#process">Acceptance</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Terms</h3><ul><li><a href="#questions">Billing</a></li><li><a href="#questions">Code ownership</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Contact</h3><ul><li><a href="mailto:armen@itchichakyan.com">Email</a></li><li>Yerevan, Armenia</li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Armen Chichakyan</span>
+        <div class="socials"></div>
+        <a class="credits" href="credits.html">Photographs via Wikimedia Commons</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>
