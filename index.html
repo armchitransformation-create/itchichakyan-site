@@ -70,6 +70,9 @@
 .ui-doc__page, .ui-doc__note, .ui-checks__list, .ui-diff__by, .ui-diff__msg { font-feature-settings: normal; }
 /* #process: the three steps in a row, the timeline across the .wrap in what is left */
 #process .steps-row { list-style: none; padding: 0; margin: auto 0 0; }
+#process .tl-frame .dg-cap__s { white-space: nowrap; }   /* "5 days" on one line under each step on a phone */
+/* headings on this English page never break a word: Safari before 17 ignores hyphenate-limit-chars and split "com-panies" */
+h1, h2, h3, .t-h1 { -webkit-hyphens: manual; hyphens: manual; }
 #process .steps-row p { color: var(--c-text); }
 #process > .wrap > .tl-frame { margin-top: var(--s-8); height: clamp(220px, 30svh, 280px); flex: none; }
 @media (max-width: 1279px) { #process > .wrap > .tl-frame { margin-top: var(--s-7); } }
