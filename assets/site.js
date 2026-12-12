@@ -42,6 +42,5 @@
 document.addEventListener('click', e => {
   const b = e.target.closest('.hero__art--page > .loop-pause, .hero__media > .loop-pause');
   if (!b) return;
-  const inner = b.parentElement.querySelector('.dg-pause');
-  if (inner) inner.click();
+  b.parentElement.querySelectorAll('.dg-pause, .ui-pause').forEach(inner => { if (inner !== b && inner.parentElement !== b.parentElement) inner.click(); });
 });
