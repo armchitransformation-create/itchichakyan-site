@@ -1,201 +1,109 @@
 <!doctype html>
-<html lang="en" data-type="software" data-radius="soft" data-buttons="tonal" data-ground="sky" data-motion>
+<html lang="en" data-type="software" data-radius="soft" data-buttons="solid" data-ground="sky" data-motion>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ITChichakyan: software development, testing and support for international companies</title>
-<meta name="description" content="Armen Chichakyan builds, tests and supports web, mobile and server software for clients abroad from Yerevan, Armenia, under a written agreement and invoiced in US dollars.">
+<title>Full-Cycle Technology &amp; AI Solutions for Business</title>
+<meta name="description" content="Custom software, AI assistants, automation and security reviews for companies. Scope, deadline and price are fixed in writing before any code.">
+
+<link rel="canonical" href="https://itchichakyan.com/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ITChichakyan: software development for international companies">
-<meta property="og:description" content="Development, testing and technical support for clients abroad, from Yerevan, Armenia, invoiced in US dollars.">
+<meta property="og:site_name" content="ITChichakyan">
+<meta property="og:url" content="https://itchichakyan.com/">
+<meta property="og:title" content="Full-Cycle Technology &amp; AI Solutions for Business">
+<meta property="og:description" content="Custom software, AI assistants, automation and security reviews for companies. Scope, deadline and price are fixed in writing before any code.">
 <meta property="og:image" content="https://itchichakyan.com/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#c3d7e5">
-<link rel="canonical" href="https://itchichakyan.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f4f5f7">
 <meta name="site-kind" content="software">
 <meta name="page-type" content="software">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/system.css">
-<link rel="stylesheet" href="assets/ui/cards.css">
-<link rel="stylesheet" href="assets/motion/motion.css">
-<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
-<link rel="stylesheet" href="assets/layout/layout.css">
-<link rel="stylesheet" href="assets/icons/icon.css">
-<link rel="stylesheet" href="assets/ui/base.css">
-<link rel="stylesheet" href="assets/ui/diff-review/fragment.css">
-<link rel="stylesheet" href="assets/ui/checklist/fragment.css">
-<link rel="stylesheet" href="assets/ui/doc/fragment.css">
-<link rel="stylesheet" href="assets/diagrams/diagram.css">
+<link rel="preload" href="/assets/fonts/SchibstedGrotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/system.css">
+<link rel="stylesheet" href="/assets/ui/cards.css">
+<link rel="stylesheet" href="/assets/motion/motion.css">
+<link rel="stylesheet" href="/assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="/assets/layout/layout.css">
+<link rel="stylesheet" href="/assets/icons/icon.css">
+<link rel="stylesheet" href="/assets/ui/base.css">
+<link rel="stylesheet" href="/assets/ui/diff-review/fragment.css">
+<link rel="stylesheet" href="/assets/ui/checklist/fragment.css">
+<link rel="stylesheet" href="/assets/ui/chat/fragment.css">
+<link rel="stylesheet" href="/assets/diagrams/diagram.css">
 <style>
 :root {
-  --p-bg: #c3d7e5; --p-surface: #d0e0eb; --p-ink: #141414; --p-muted: #4a5068;
-  --p-accent: #0f5257; --p-accent-ink: #ffffff; --p-action: #0f5257; --p-action-ink: #ffffff;
-  --p-inv-bg: #141414; --p-inv-surface: #1e1f20; --p-inv-ink: #c3d7e5; --p-inv-muted: #808b94;
-  --p-inv-accent: #c3d7e5; --p-inv-accent-ink: #141414; --p-inv-action: #c3d7e5; --p-inv-action-ink: #141414;
+  --p-bg: #f4f5f7; --p-surface: #ffffff; --p-ink: #0e1a2b; --p-muted: #4f5b6b;
+  --p-accent: #8a6a2f; --p-accent-ink: #f4f5f7; --p-action: #0e1a2b; --p-action-ink: #f4f5f7;
+  --p-inv-bg: #0e1a2b; --p-inv-surface: #1b2737; --p-inv-ink: #f4f5f7; --p-inv-muted: #a3aab4;
+  --p-inv-accent: #d2b273; --p-inv-accent-ink: #0e1a2b; --p-inv-action: #f4f5f7; --p-inv-action-ink: #0e1a2b;
   --font-display: "Schibsted Grotesk", system-ui, sans-serif;
   --font-text: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   --display-weight: 400;
   --display-tracking: -0.035em;
   --display-tracking-xl: -0.042em;
   --ly-scale: 0.98;
   --ui-font: var(--font-text);
-}
-/* the hero's art (layout.css 5, hero--collage): the code review on the mesh, cut only by the frame's bottom,
-   where it fades (a diff is never cut by the right edge: its button sits at the comment's right); the statement
-   of work over the window's lower-left corner, 300 wide, 32 in */
-.hero__art > .ly-piece--main { width: calc(100% - 2 * var(--s-8)); bottom: 0;
-  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 64px), transparent); mask-image: linear-gradient(to bottom, #000 calc(100% - 64px), transparent); }
-.hero__art > .ly-piece--main > .ui-diff { width: 100%; max-width: 760px; }
-.hero__art > .ly-piece--note { left: var(--s-7); bottom: var(--s-7); width: 300px; z-index: 1; }
-/* the name across the .wrap (close-word): system.css sizes 8 letters to fill 1280; ITChichakyan has 12, so it is
-   sized from the .wrap's width to fit on one line at every width */
-.closing .close__word { font-size: calc(min(100vw - 2 * var(--gut), var(--container)) / 6.05); line-height: 1; min-width: 0; }
-@media (max-width: 1023px) { .hero__art > .ly-piece--main { width: calc(100% - 2 * var(--s-6)); } }
-@media (max-width: 639px) { .hero__art > .ly-piece--main { width: calc(100% - 2 * var(--s-4)); } }
-/* below 1024 the splits stack.
-   #services: one screen; on a tablet the rows run in two columns so the diagram (.frame--fill) keeps a real share
-   of the screen; on a phone two screens, the diagram taking what the rows leave. */
-@media (min-width: 1024px) and (max-width: 1279px) {
-  #services { --h: 2; }
-  #services .grid { display: contents; }
-  #services .rows { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gutter); align-content: start; }
-  #services .rows > li:nth-child(2) { padding-top: 0; }
-  #services .frame { margin-top: auto; flex: none; height: calc(100svh - var(--padt) - var(--padb)); }
-}
-/* the fragments' running words in the page's face: base.css sets tabular figures for its tables, and in Schibsted
-   that also sets the full stop and the comma on a figure's width ("paid for ."), so prose drops it */
-.ui-doc__page, .ui-doc__note, .ui-checks__list, .ui-diff__by, .ui-diff__msg { font-feature-settings: normal; }
-/* #process: the three steps in a row, the timeline across the .wrap in what is left */
-#process .steps-row { list-style: none; padding: 0; margin: auto 0 0; }
-#process .tl-frame .dg-cap__s { white-space: nowrap; }   /* "5 days" on one line under each step on a phone */
-/* headings on this English page never break a word: Safari before 17 ignores hyphenate-limit-chars and split "com-panies" */
-h1, h2, h3, .t-h1 { -webkit-hyphens: manual; hyphens: manual; }
-#process .steps-row p { color: var(--c-text); }
-#process > .wrap > .tl-frame { margin-top: var(--s-8); height: clamp(220px, 30svh, 280px); flex: none; }
-@media (max-width: 1279px) { #process > .wrap > .tl-frame { margin-top: var(--s-7); } }
-/* #questions: the words, then the agreement on its lit panel down to the section's foot */
-#questions .q-side { display: flex; flex-direction: column; gap: var(--s-7); min-height: 0; align-self: stretch; }
-#questions .q-side > .panel { flex: 1 1 0; min-height: 280px; }
-/* a short laptop screen (1366x768): a section grows past its screen rather than lay its last rows under the next */
-@media (min-width: 1280px) and (max-height: 859px) {
-  main > section.section:not([data-moment]) { height: auto; min-height: 100svh; }
-  main > section.section:not([data-moment]) > .wrap { height: auto; }
-  main > section.section .grid.fill { flex: 1 0 auto; }
-}
-/* #questions from 640 to 1279: two screens, the words and the agreement on the first, the answers on the second */
-@media (min-width: 640px) and (max-width: 1279px) {
-  #questions { --h: 2; }
-  #questions .grid { display: contents; }
-  #questions .q-side { flex: 1 1 0; }
-  #questions .faq { margin-top: var(--s-8); }
-}
-@media (min-width: 640px) and (max-width: 1023px) {
-  #services .rows { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gutter); align-content: start; }
-  #services .rows > li:nth-child(2) { padding-top: 0; }
-}
-/* a phone has no action bar here, so the bar keeps the name and the menu, as system.css does with one: the main
-   action sits in the hero, the menu sheet and the close (copy.md rule 5) */
-@media (max-width: 639px) {
-  .nav:not(.is-open) .nav__actions { display: none; }
-  .nav:not(.is-open) .nav__actions + .nav__toggle { margin-left: auto; }
-  #services, #questions { --hm: 2; }
-  #questions .grid { display: contents; }
-  #questions .q-side { flex: none; }
-  #questions .q-side > .panel { flex: none; height: 480px; }
-  #questions .faq { margin-top: var(--s-7); }
-  #process > .wrap > .tl-frame { height: 150px; margin-top: var(--s-6); }
-  #process .steps-row { margin-top: var(--s-6); row-gap: var(--s-4); }
-}
-</style>
+  --logo-accent: var(--accent);
+}</style>
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "ITChichakyan", "url": "https://itchichakyan.com/", "email": "armen@itchichakyan.com", "logo": "https://itchichakyan.com/favicon.svg", "address": {"@type": "PostalAddress", "addressLocality": "Yerevan", "addressCountry": "AM"}, "founder": {"@type": "Person", "name": "Armen Chichakyan"}}</script>
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
-<script src="assets/backgrounds/backgrounds.js"></script>
+<script src="/assets/backgrounds/backgrounds.js"></script>
 <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
-<link rel="modulepreload" href="assets/moments/moments.js">
-<link rel="modulepreload" href="assets/moments/lib.js">
-<link rel="modulepreload" href="assets/moments/iris-opens/moment.js">
+<link rel="modulepreload" href="/assets/moments/moments.js">
+<link rel="modulepreload" href="/assets/moments/iris-opens/moment.js">
+<link rel="stylesheet" href="/assets/moments/iris-opens/moment.css">
 </head>
 <body>
-<!-- type: software (an IT contractor selling software development, testing and support; site-kind software:
-     Armen asked for one abstract tech look in place of stock photographs, so the page is dealt on the software
-     branch, where effects, diagrams and UI are allowed)
-     deal: hero collage (re-dealt from photo: no photographs), nav nav-mega (its picture card dropped: no photograph),
-     close close-word (close-photo re-dealt: no photograph), footer footer-columns, rhythm dark-band (#process),
-     buttons tonal, mark initial; palette swap-pastels (cool blue ground of screen-lit rooms, a deep teal accent:
-     reads as engineering), type schibsted; lit ground sky
-     effect: gradient-mesh in the hero's art frame (effects.mjs, --slots hero --quiet, patterns excluded: it holds UI)
-     grounds: none (pick.mjs: no calm deal, flat tokens)
-     moments: iris-opens in #process
-     diagrams: hub in #services (what gets built), timeline in #process (request to support) -->
+<!-- home: hero collage (code review and statement of work on the gradient-mesh frame), moment iris-opens (#approach) -->
 <header class="nav">
   <div class="wrap nav__bar">
-    <a class="skip-link" href="#top">Skip to content</a>
-    <a class="nav__logo" href="#top"><span class="mark mark--initial" aria-hidden="true">I</span>ITChichakyan</a>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="nav__logo" href="/" aria-label="ITChichakyan, home"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="-2 -31 275.5 41" class="logo"><rect x="0" y="-31" width="54.61" height="38" rx="5" fill="currentColor"/><path d="M7.61 0.0V-4.97H11.50V-23.14H7.61V-28.12H21.43V-23.14H17.54V-4.97H21.43V0.0Z M33.79 0.0V-23.02H23.85V-28.12H49.80V-23.02H39.82V0.0Z" fill="var(--logo-ground, #fff)"/><g transform="translate(-4 0)"><path d="M77.68 0.48Q73.64 0.48 70.61 -1.37Q67.59 -3.23 65.92 -6.54Q64.25 -9.85 64.25 -14.17Q64.25 -18.40 65.86 -21.65Q67.47 -24.90 70.47 -26.75Q73.47 -28.60 77.64 -28.60Q82.00 -28.60 85.20 -26.37Q88.40 -24.14 89.44 -19.68L85.06 -18.65Q84.29 -21.95 82.32 -23.53Q80.34 -25.11 77.59 -25.11Q74.79 -25.11 72.81 -23.70Q70.84 -22.28 69.79 -19.80Q68.74 -17.32 68.74 -14.07Q68.74 -10.78 69.82 -8.28Q70.89 -5.78 72.84 -4.39Q74.79 -3.00 77.46 -3.00Q80.36 -3.00 82.44 -4.73Q84.52 -6.47 85.13 -9.57L89.63 -8.45Q88.48 -4.10 85.27 -1.81Q82.06 0.48 77.68 0.48Z M93.17 0.0V-29.29H97.14V-16.13L96.81 -16.99Q97.66 -19.02 99.47 -20.29Q101.28 -21.57 103.88 -21.57Q106.17 -21.57 107.77 -20.54Q109.37 -19.51 110.22 -17.63Q111.06 -15.75 111.06 -13.16V0.0H107.10V-12.79Q107.10 -15.44 106.18 -16.91Q105.26 -18.38 102.88 -18.38Q100.27 -18.38 98.70 -16.50Q97.14 -14.61 97.14 -10.82V0.0Z M115.46 0.0V-21.09H119.43V0.0ZM117.44 -24.35Q116.14 -24.35 115.28 -25.22Q114.41 -26.09 114.41 -27.38Q114.41 -28.70 115.28 -29.56Q116.14 -30.42 117.44 -30.42Q118.76 -30.42 119.62 -29.56Q120.48 -28.70 120.48 -27.38Q120.48 -26.09 119.62 -25.22Q118.76 -24.35 117.44 -24.35Z M133.50 0.48Q130.43 0.48 128.19 -0.86Q125.95 -2.21 124.74 -4.68Q123.53 -7.16 123.53 -10.54Q123.53 -13.93 124.74 -16.40Q125.95 -18.88 128.19 -20.22Q130.42 -21.57 133.49 -21.57Q135.79 -21.57 137.64 -20.73Q139.50 -19.89 140.80 -18.30Q142.09 -16.71 142.66 -14.44L138.73 -13.48Q138.22 -15.89 136.88 -17.15Q135.54 -18.41 133.48 -18.41Q130.72 -18.41 129.26 -16.33Q127.80 -14.25 127.80 -10.53Q127.80 -6.79 129.26 -4.73Q130.71 -2.67 133.48 -2.67Q135.52 -2.67 136.85 -3.87Q138.18 -5.08 138.74 -7.40L142.61 -6.45Q142.16 -4.76 141.30 -3.48Q140.44 -2.19 139.26 -1.30Q138.08 -0.42 136.63 0.02Q135.17 0.48 133.50 0.48Z M146.38 0.0V-29.29H150.35V-16.13L150.01 -16.99Q150.87 -19.02 152.68 -20.29Q154.49 -21.57 157.09 -21.57Q159.38 -21.57 160.98 -20.54Q162.57 -19.51 163.42 -17.63Q164.27 -15.75 164.27 -13.16V0.0H160.30V-12.79Q160.30 -15.44 159.38 -16.91Q158.46 -18.38 156.08 -18.38Q153.47 -18.38 151.91 -16.50Q150.35 -14.61 150.35 -10.82V0.0Z M174.21 0.47Q172.12 0.47 170.53 -0.30Q168.94 -1.08 168.05 -2.49Q167.16 -3.90 167.16 -5.76Q167.16 -7.76 168.33 -9.36Q169.49 -10.95 171.87 -11.88Q174.25 -12.81 177.87 -12.81H181.24L180.89 -12.41V-13.58Q180.89 -16.00 179.94 -17.26Q178.99 -18.53 176.78 -18.53Q174.69 -18.53 173.56 -17.44Q172.44 -16.35 172.33 -14.49L168.03 -15.38Q168.25 -17.09 169.39 -18.49Q170.52 -19.90 172.47 -20.74Q174.41 -21.58 177.04 -21.58Q179.66 -21.58 181.36 -20.63Q183.06 -19.68 183.89 -17.82Q184.72 -15.95 184.72 -13.18V-4.22Q184.72 -3.57 184.90 -3.36Q185.09 -3.14 185.69 -3.14H186.82V0.0H184.54Q182.96 0.0 181.98 -0.91Q181.01 -1.83 181.01 -3.33V-4.68L181.64 -4.58Q181.34 -3.75 180.78 -2.87Q180.22 -2.00 179.33 -1.23Q178.44 -0.47 177.18 0.00Q175.91 0.47 174.21 0.47ZM175.20 -2.59Q176.76 -2.59 178.05 -3.34Q179.35 -4.10 180.13 -5.68Q180.91 -7.27 180.91 -9.77V-10.02H177.84Q175.38 -10.02 173.98 -9.37Q172.57 -8.73 171.99 -7.78Q171.41 -6.84 171.41 -5.90Q171.41 -5.02 171.81 -4.27Q172.22 -3.51 173.06 -3.05Q173.89 -2.59 175.20 -2.59Z M190.40 0.0V-29.29H194.37V-12.01L203.80 -21.09H208.86L200.36 -13.11L209.07 0.0H204.48L197.56 -10.43L194.37 -7.43V0.0Z M213.39 7.61V4.46H216.69Q217.06 4.46 217.26 4.25Q217.45 4.04 217.63 3.56L219.03 -0.41L218.70 1.25L210.03 -21.09H214.47L220.85 -2.31L220.16 -2.45L226.52 -21.09H230.93L220.94 4.95Q220.43 6.26 219.35 6.94Q218.27 7.61 217.00 7.61Z M239.60 0.47Q237.52 0.47 235.92 -0.30Q234.33 -1.08 233.44 -2.49Q232.55 -3.90 232.55 -5.76Q232.55 -7.76 233.72 -9.36Q234.89 -10.95 237.26 -11.88Q239.64 -12.81 243.26 -12.81H246.63L246.28 -12.41V-13.58Q246.28 -16.00 245.33 -17.26Q244.39 -18.53 242.17 -18.53Q240.08 -18.53 238.96 -17.44Q237.83 -16.35 237.72 -14.49L233.42 -15.38Q233.64 -17.09 234.78 -18.49Q235.92 -19.90 237.86 -20.74Q239.80 -21.58 242.43 -21.58Q245.06 -21.58 246.75 -20.63Q248.45 -19.68 249.28 -17.82Q250.11 -15.95 250.11 -13.18V-4.22Q250.11 -3.57 250.30 -3.36Q250.48 -3.14 251.09 -3.14H252.21V0.0H249.94Q248.35 0.0 247.38 -0.91Q246.40 -1.83 246.40 -3.33V-4.68L247.03 -4.58Q246.73 -3.75 246.17 -2.87Q245.61 -2.00 244.73 -1.23Q243.84 -0.47 242.57 0.00Q241.31 0.47 239.60 0.47ZM240.60 -2.59Q242.15 -2.59 243.45 -3.34Q244.74 -4.10 245.52 -5.68Q246.31 -7.27 246.31 -9.77V-10.02H243.24Q240.78 -10.02 239.37 -9.37Q237.97 -8.73 237.39 -7.78Q236.80 -6.84 236.80 -5.90Q236.80 -5.02 237.21 -4.27Q237.61 -3.51 238.45 -3.05Q239.29 -2.59 240.60 -2.59Z M255.78 0.0V-21.09H259.55V-16.30L259.41 -17.16Q260.28 -19.05 262.08 -20.31Q263.88 -21.57 266.46 -21.57Q268.76 -21.57 270.37 -20.54Q271.97 -19.51 272.82 -17.63Q273.67 -15.75 273.67 -13.16V0.0H269.70V-12.87Q269.70 -15.38 268.72 -16.88Q267.74 -18.38 265.47 -18.38Q262.96 -18.38 261.35 -16.42Q259.75 -14.46 259.75 -10.66V0.0Z" fill="currentColor"/></g></svg></a>
     <nav class="nav__links" aria-label="Main">
-      <div class="nav__item">
-        <a class="nav__link" href="#services">Services <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        <div class="nav__menu">
-          <div class="wrap grid">
-            <div class="menu-col span-4">
-              <p class="t-label">Build</p>
-              <a href="#services">Development<span>Web, mobile and server apps</span></a>
-              <a href="#services">Maintenance<span>Fixes, updates, migrations</span></a>
-            </div>
-            <div class="menu-col span-4">
-              <p class="t-label">Check</p>
-              <a href="#services">Testing and QA<span>Test plans, regression, load</span></a>
-              <a href="#services">Security review<span>Code and configuration</span></a>
-            </div>
-            <div class="menu-col span-4">
-              <p class="t-label">Run</p>
-              <a href="#services">Technical support<span>Monitoring and incidents</span></a>
-              <a href="#services">Consulting<span>Architecture and estimates</span></a>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="nav__item"><a class="nav__link" href="#process">Process</a></div>
-      <div class="nav__item"><a class="nav__link" href="#questions">Terms</a></div>
-      <div class="nav__item"><a class="nav__link" href="#contact">Contact</a></div>
+      <div class="nav__item"><a class="nav__link" href="/services/">Services <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="nav__menu"><div class="wrap menu-grid"><div class="menu-col"><p class="t-label">AI &amp; Automation</p><a href="/services/artificial-intelligence/">AI engineering<span>Assistants, agents and document reading</span></a><a href="/services/business-automation/">Business automation<span>Workflows that remove manual steps</span></a></div><div class="menu-col"><p class="t-label">Software Engineering</p><a href="/services/custom-software-development/">Custom software<span>Internal tools, portals, SaaS and MVPs</span></a><a href="/services/web-development/">Web development<span>Sites, portals, shops and web apps</span></a><a href="/services/mobile-app-development/">Mobile apps<span>iOS and Android apps for clients and staff</span></a><a href="/services/software-testing/">QA &amp; testing<span>Test plans, automated tests, real devices</span></a></div><div class="menu-col"><p class="t-label">Enterprise Systems</p><a href="/services/enterprise-systems/">Enterprise systems<span>CRM, ERP, WMS and TMS, built or extended</span></a><a href="/services/system-integration/">API &amp; integration<span>Connect CRM, ERP, payments and messaging</span></a><a href="/services/data-analytics/">Data &amp; BI<span>One source of data, dashboards, reports</span></a><a href="/services/iot-smart-systems/">IoT &amp; smart systems<span>Sensor, tracker and camera data, alerts</span></a></div><div class="menu-col"><p class="t-label">Cybersecurity</p><a href="/services/cybersecurity/">Cybersecurity<span>Security reviews, fixes and retests</span></a></div><div class="menu-col"><p class="t-label">Digital Design</p><a href="/services/digital-design/">Product design<span>Research, prototypes and interfaces</span></a></div><div class="menu-col"><p class="t-label">Cloud &amp; Infrastructure</p><a href="/services/cloud-devops/">Cloud &amp; DevOps<span>Servers, deployment, monitoring, backups</span></a><a href="/services/managed-it-services/">Managed IT<span>Monthly support in agreed hours</span></a></div><div class="menu-col"><p class="t-label">Consulting</p><a href="/services/technology-consulting/">Technology consulting<span>Architecture, budgets and due diligence</span></a></div><div class="menu-col menu-col--all"><a href="/services/">All services<span>15 services in seven groups</span></a></div></div></div></div>
+      <div class="nav__item"><a class="nav__link" href="/industries/">Industries <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="nav__menu"><div class="wrap menu-grid menu-grid--3"><div class="menu-col menu-col--wide"><a href="/industries/logistics-transportation/">Logistics &amp; transportation<span>Dispatch, tracking, documents, billing</span></a><a href="/industries/warehousing-fulfillment/">Warehousing &amp; fulfillment<span>Stock by location, scanning, orders</span></a><a href="/industries/restaurants-food-service/">Restaurants &amp; food service<span>Orders, kitchen screens, food costs</span></a><a href="/industries/retail-ecommerce/">Retail &amp; e-commerce<span>One catalogue, shared stock, all orders</span></a><a href="/industries/banking-fintech/">Banking &amp; FinTech<span>Transactions, reconciliation, accounts</span></a><a href="/industries/real-estate-construction/">Real estate &amp; construction<span>Listings, leases, payments, budgets</span></a></div><div class="menu-col menu-col--all"><a href="/industries/">All industries<span>Solutions we build, by industry</span></a></div></div></div></div>
+      <div class="nav__item"><a class="nav__link" href="/technologies/">Technologies</a></div>
+      <div class="nav__item"><a class="nav__link" href="/about/">Company <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="nav__menu"><div class="wrap menu-grid menu-grid--3"><div class="menu-col menu-col--wide menu-col--plain"><a href="/process/">How we work</a><a href="/engagement-models/">Engagement models</a><a href="/technologies/">Technologies</a><a href="/products/">Products</a><a href="/about/">About</a></div></div></div></div>
+      <div class="nav__item"><a class="nav__link" href="/contact/">Contact</a></div>
     </nav>
     <div class="nav__actions">
-      <a class="btn btn--primary" href="mailto:armen@itchichakyan.com?subject=Estimate%20request">Request an estimate</a>
+      <a class="btn btn--primary" href="/contact/">Request an estimate</a>
     </div>
     <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
       <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
     </button>
   </div>
 </header>
-
-<main id="top">
+<main id="main">
   <section class="hero hero--collage" data-enter aria-labelledby="hero-h">
     <div class="wrap"><div class="hero-text grid hero__grid">
       <div class="hero__text span-5">
-        <h1 id="hero-h">Development for international companies</h1>
-        <p class="hero__lead">Armen Chichakyan builds, tests and supports web, mobile and server software for clients abroad from Yerevan, Armenia, under a written agreement, invoiced in US dollars.</p>
-        <div class="btn-row"><a class="btn btn--primary" href="mailto:armen@itchichakyan.com?subject=Estimate%20request">Request an estimate<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
-        <p class="hero__proof">A statement of work within five business days.</p>
+        <h1 id="hero-h">Software, AI and automation for companies</h1>
+        <p class="hero__lead">We study how your company works, then design, build, integrate and secure the software it runs on. One contractor from the first review to support after launch.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="/contact/">Request an estimate<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="/services/">See all services</a></div>
+        <p class="hero__proof">A reply within 2 business days of your request. Invoices in US dollars.</p>
       </div>
-      <div class="hero__art span-6 start-7" data-ui-pause-host data-fx="gradient-mesh" data-fx-seed="11" data-fx-palette='{"bg":"#a7c3d6","surface":"#d3e2ec","ink":"#141414","muted":"#3d4a5c","accent":"#3b7f8c"}' data-fx-params='{"speed":0.05,"calm":0.3,"calmX":0.55,"calmY":0.45,"tint":0.5,"relief":0.35}' role="img" aria-label="A code review with a suggested fix, beside a statement of work whose five steps are ticked in order">
+      <div class="hero__art span-6 start-7" data-ui-pause-host data-fx="gradient-mesh" data-fx-seed="11" data-fx-palette='{"bg":"#14213a","surface":"#22324b","ink":"#f4f5f7","muted":"#939aa4","accent":"#8a6a2f"}' data-fx-params='{"speed":0.05,"calm":0.3,"calmX":0.55,"calmY":0.45,"tint":0.5,"relief":0.35}' role="img" aria-label="A code review with a suggested fix, beside a statement of work whose five steps are ticked in order">
         <div class="ly-piece ly-piece--main" aria-hidden="true">
           <div class="ui ui-panel ui-diff" data-ui="diff-review">
             <div class="ui-diff__head">
               <svg class="ui-icon ui-diff__fold" viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 6.25 3.5 3.5 3.5-3.5"/></svg>
-              <span class="ui-diff__tool" aria-hidden="true"><img data-icon="typescript" src="assets/icons/typescript.svg" width="13" height="13" alt=""></span>
+              <span class="ui-diff__tool" aria-hidden="true"><img data-icon="python" src="/assets/icons/python.svg" width="13" height="13" alt=""></span>
               <span class="ui-diff__repo">orders/api</span><i class="ui-diff__slash" aria-hidden="true">/</i>
-              <span class="ui-diff__path"><span class="ui-diff__dir">src/payments/</span><b>settle.ts</b></span>
+              <span class="ui-diff__path"><span class="ui-diff__dir">src/payments/</span><b>settle.py</b></span>
               <span class="ui-spacer"></span>
               <span class="ui-diff__stat"><b class="is-add"><span class="ui-diff__was">+3</span><span class="ui-diff__now">+4</span></b><b class="is-del"><span class="ui-diff__was">&minus;2</span><span class="ui-diff__now">&minus;3</span></b><span class="ui-diff__bar" aria-hidden="true"><i class="is-add"></i><i class="is-add"></i><i class="is-add"></i><i class="is-del"></i><i class="is-del"></i></span></span>
             </div>
-            <div class="ui-diff__hunk"><span>@@ -38,10 +38,11 @@</span> <em class="ui-diff__sig">function settleJob(job, i = 0) {</em></div>
+            <div class="ui-diff__hunk"><span>@@ -38,10 +38,11 @@</span> <em class="ui-diff__sig">def settle_job(job, i=0):</em></div>
             <div class="ui-diff__lines">
-              <div class="ui-diff__ln"><i>38</i><i>38</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span><span class="k">const</span> cfg = <span class="f">loadConfig</span>(<span class="s">"payments"</span>);</span></div>
-              <div class="ui-diff__ln is-del"><i>39</i><i></i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span><span class="k">while</span> (i++ &lt; <mark class="ui-diff__w"><span class="n">5</span></mark>) {</span></div>
-              <div class="ui-diff__ln is-add"><i></i><i>39</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span><span class="k">while</span> (i++ &lt; <mark class="ui-diff__w">cfg.max</mark>) {</span></div>
-              <div class="ui-diff__ln is-target" data-diff-target><i>40</i><i>40</i><span class="ui-diff__code" data-i="2"><span class="ui-diff__ind">    </span><span class="k">const</span> res = <span class="k">await</span> <span class="f">post</span>(job, <mark class="ui-diff__w"><span class="n">8000</span></mark>);</span></div>
-              <div class="ui-diff__sug" data-diff-sug><div class="ui-diff__ln is-add"><i></i><i>40</i><span class="ui-diff__code" data-i="2"><span class="ui-diff__ind">    </span><span class="k">const</span> res = <span class="k">await</span> <span class="f">post</span>(job, <mark class="ui-diff__w">cfg.timeout</mark>);</span></div></div>
+              <div class="ui-diff__ln"><i>38</i><i>38</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span>cfg = <span class="f">load_config</span>(<span class="s">"payments"</span>)</span></div>
+              <div class="ui-diff__ln is-del"><i>39</i><i></i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span><span class="k">while</span> i &lt; <mark class="ui-diff__w"><span class="n">5</span></mark>:</span></div>
+              <div class="ui-diff__ln is-add"><i></i><i>39</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span><span class="k">while</span> i &lt; <mark class="ui-diff__w">cfg.max_tries</mark>:</span></div>
+              <div class="ui-diff__ln is-target" data-diff-target><i>40</i><i>40</i><span class="ui-diff__code" data-i="2"><span class="ui-diff__ind">    </span>res = <span class="f">post</span>(job, timeout=<mark class="ui-diff__w"><span class="n">8</span></mark>)</span></div>
+              <div class="ui-diff__sug" data-diff-sug><div class="ui-diff__ln is-add"><i></i><i>40</i><span class="ui-diff__code" data-i="2"><span class="ui-diff__ind">    </span>res = <span class="f">post</span>(job, timeout=<mark class="ui-diff__w">cfg.timeout</mark>)</span></div></div>
               <div class="ui-diff__thread">
                 <div class="ui-diff__by">
                   <span class="ui-avatar" data-tone="4">AC</span>
@@ -209,15 +117,15 @@ h1, h2, h3, .t-h1 { -webkit-hyphens: manual; hyphens: manual; }
                 </div>
                 <div class="ui-diff__msg">Use <code>cfg.timeout</code> here, like the loop.</div>
               </div>
-              <div class="ui-diff__ln"><i>41</i><i>41</i><span class="ui-diff__code" data-i="2"><span class="ui-diff__ind">    </span><span class="k">if</span> (res.ok) <span class="k">return</span> res.receipt;</span></div>
-              <div class="ui-diff__ln is-del"><i>42</i><i></i><span class="ui-diff__code" data-i="2"><span class="ui-diff__ind">    </span><span class="k">await</span> <span class="f">sleep</span>(<mark class="ui-diff__w"><span class="n">1000</span></mark>);</span></div>
-              <div class="ui-diff__ln is-add"><i></i><i>42</i><span class="ui-diff__code" data-i="2"><span class="ui-diff__ind">    </span><span class="k">await</span> <span class="f">sleep</span>(<mark class="ui-diff__w"><span class="f">backoff</span>(i, cfg.baseMs)</mark>);</span></div>
-              <div class="ui-diff__ln is-add"><i></i><i>43</i><span class="ui-diff__code" data-i="2"><span class="ui-diff__ind">    </span>log.<span class="f">warn</span>(<span class="s">"retry"</span>, job.id);</span></div>
-              <div class="ui-diff__ln"><i>43</i><i>44</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span>}</span></div>
-              <div class="ui-diff__ln"><i>44</i><i>45</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span><span class="k">throw new</span> <span class="f">SettleError</span>(job.id);</span></div>
-              <div class="ui-diff__ln"><i>45</i><i>46</i><span class="ui-diff__code" data-i="0">}</span></div>
+              <div class="ui-diff__ln"><i>41</i><i>41</i><span class="ui-diff__code" data-i="2"><span class="ui-diff__ind">    </span><span class="k">if</span> res.ok: <span class="k">return</span> res.receipt</span></div>
+              <div class="ui-diff__ln is-del"><i>42</i><i></i><span class="ui-diff__code" data-i="2"><span class="ui-diff__ind">    </span>time.<span class="f">sleep</span>(<mark class="ui-diff__w"><span class="n">1</span></mark>)</span></div>
+              <div class="ui-diff__ln is-add"><i></i><i>42</i><span class="ui-diff__code" data-i="2"><span class="ui-diff__ind">    </span>time.<span class="f">sleep</span>(<mark class="ui-diff__w"><span class="f">backoff</span>(i, cfg.base_s)</mark>)</span></div>
+              <div class="ui-diff__ln is-add"><i></i><i>43</i><span class="ui-diff__code" data-i="2"><span class="ui-diff__ind">    </span>log.<span class="f">warning</span>(<span class="s">"retry %s"</span>, job.id)</span></div>
+              <div class="ui-diff__ln"><i>43</i><i>44</i><span class="ui-diff__code" data-i="2"><span class="ui-diff__ind">    </span>i += <span class="n">1</span></span></div>
+              <div class="ui-diff__ln"><i>44</i><i>45</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span><span class="k">raise</span> <span class="f">SettleError</span>(job.id)</span></div>
+              <div class="ui-diff__ln"><i>45</i><i>46</i><span class="ui-diff__code" data-i="0"></span></div>
               <div class="ui-diff__ln"><i>46</i><i>47</i><span class="ui-diff__code" data-i="0"></span></div>
-              <div class="ui-diff__ln"><i>47</i><i>48</i><span class="ui-diff__code" data-i="0"><span class="k">export default</span> settleJob;</span></div>
+              <div class="ui-diff__ln"><i>47</i><i>48</i><span class="ui-diff__code" data-i="0">__all__ = [<span class="s">"settle_job"</span>]</span></div>
             </div>
           </div>
         </div>
@@ -226,7 +134,7 @@ h1, h2, h3, .t-h1 { -webkit-hyphens: manual; hyphens: manual; }
             <div class="ui-checks__head">
               <div class="ui-title">Statement of work</div>
               <span class="ui-spacer"></span>
-              <div class="ui-meta" data-checks-count>0 of 5</div>
+              <div class="ui-meta"><span data-checks-count>0 of 5</span><span class="rm-show">5 of 5</span></div>
             </div>
             <div class="ui-checks__bar"><i data-checks-bar style="--k:0"></i></div>
             <ul class="ui-checks__list">
@@ -242,113 +150,92 @@ h1, h2, h3, .t-h1 { -webkit-hyphens: manual; hyphens: manual; }
     </div></div>
   </section>
 
-  <section class="section" id="services" aria-labelledby="services-h">
-    <div class="wrap">
-      <div class="section-head"><h2 id="services-h">IT services. <span class="muted">Each starts with a statement of work.</span></h2></div>
-      <div class="grid grid--top fill">
-        <ul class="rows span-5">
-          <li><span class="rows__name">Software development</span><p>Web, mobile and server apps, API integrations.</p></li>
-          <li><span class="rows__name">Maintenance</span><p>Fixes, updates and migrations of software you run.</p></li>
-          <li><span class="rows__name">Testing and QA</span><p>Test plans, automated tests, regression and load.</p></li>
-          <li><span class="rows__name">Technical support</span><p>Monitoring and incident response in agreed hours.</p></li>
-          <li><span class="rows__name">Security review</span><p>Code and configuration checks, with your consent.</p></li>
-          <li><span class="rows__name">Consulting</span><p>Architecture, tools, estimates and due diligence.</p></li>
-        </ul>
-        <div class="frame frame--fill span-6 start-7">
-          <div class="dg" data-dg-still data-diagram='{"layout":"hub","alt":"Your product at the centre, with the web app, mobile app, API, database, tests and monitoring around it.","ground":"glow","center":{"label":"Your product","icon":"ui:box"},"spokes":[{"label":"Web app","icon":"ui:globe"},{"label":"Mobile app","icon":"ui:smartphone"},{"label":"API","icon":"ui:server"},{"label":"Database","icon":"ui:database"},{"label":"Tests","icon":"ui:flask-conical"},{"label":"Monitoring","icon":"ui:bell-ring"}]}'></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section ground-inverse" id="process" data-moment="iris-opens" data-moment-opts='{"from": "base"}' aria-labelledby="process-h">
-    <div class="wrap">
-      <div class="section-head"><h2 id="process-h">Steps from request to support</h2><p class="t-lead">You describe the task. I reply with a statement of work you can sign, and nothing starts without one.</p></div>
-      
-      <div class="frame tl-frame">
-        <div class="dg" data-dg-still data-diagram='{"layout":"timeline","orient":"h","alt":"Your request, a statement of work within five business days, build and test, acceptance within five business days, then 30 days of free fixes.","steps":[{"label":"Request","sub":"Day 0","icon":"ui:message-square"},{"label":"Scope","sub":"5 days","icon":"ui:file-text"},{"label":"Build","sub":"Deadline","icon":"ui:git-pull-request"},{"label":"Accept","sub":"5 days","icon":"ui:file-check"},{"label":"Fixes","sub":"30 days","icon":"ui:refresh-cw"}]}'></div>
-      </div>
-      <ol class="grid grid--top steps-row">
-        <li class="span-4 stack-2"><h3 class="t-card">Scope and price</h3><p>Within five business days: scope, deadline, and a fixed price or an hourly rate.</p></li>
-        <li class="span-4 stack-2"><h3 class="t-card">Build and test</h3><p>Code goes to your repository with its tests, hourly work with a report of hours.</p></li>
-        <li class="span-4 stack-2"><h3 class="t-card">Accept and support</h3><p>Five business days to accept. Defects in the first 30 days are fixed free.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="section" id="questions" aria-labelledby="questions-h">
-    <div class="wrap">
-      <div class="grid grid--top fill">
-        <div class="span-5 q-side">
-          <div class="stack-4">
-            <h2 id="questions-h">Terms and questions</h2>
-            <p class="t-lead">These are the terms of the standard agreement. A statement of work can change any of them, in writing.</p>
-          </div>
-          <div class="panel" data-fx="painterly-landscape" data-fx-seed="23" data-fx-palette='{"bg":"#a7bccb","accent":"#6f9aa6"}' data-fx-params='{"blur":1,"brush":0.35,"slope":0,"hillY":0.3,"horizon":0.62,"calm":0.2,"calmX":0.4,"calmY":0.4,"drift":0,"side":1}' style="--calm-k:0%" role="img" aria-label="The payment clause of the standard agreement">
-            <div class="stage stage--fade-b">
-              <div class="at-corner to-edge" aria-hidden="true">
-                <div class="ui ui-doc" data-ui="doc">
-                  <article class="ui-doc__page">
-                    <div class="ui-doc__label">Standard agreement</div>
-                    <div class="ui-doc__title">4. Payment</div>
-                    <div class="ui-doc__text">Invoices are monthly, in <mark class="ui-doc__mark is-on">US dollars</mark>, by bank transfer to Armenia.</div>
-                    <div class="ui-doc__text">Fixed-price work is billed per <mark class="ui-doc__mark" data-kind="Term" data-msg="Due in 15 days from the invoice." data-where="Clause 4.3">accepted stage</mark>, hourly work with a report of hours.</div>
-                    <div class="ui-doc__text">Invoices are due in 15 days.</div>
-                    <div class="ui-doc__title">5. Code ownership</div>
-                    <div class="ui-doc__text">You own the code once it is paid for. Tools and libraries I had before stay mine, with a permanent licence to use them in your product.</div>
-                    <div class="ui-doc__title">6. Ending the agreement</div>
-                    <div class="ui-doc__text">Either side can end the agreement with 30 days’ written notice. You pay for the work done up to that day.</div>
-                  </article>
-                  <aside class="ui-doc__note ui-panel is-on" aria-live="polite">
-                    <div class="ui-doc__kind"><span class="ui-doc__dot"></span><span data-doc-kind>Term</span></div>
-                    <div class="ui-doc__msg" data-doc-msg>A statement of work can change it, in writing.</div>
-                    <div class="ui-doc__where" data-doc-where>Clause 4.1</div>
-                  </aside>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="faq span-6 start-7">
-          <div class="faq__item"><h3>How do pricing and billing work?</h3><p>Monthly, in US dollars, by bank transfer to Armenia. Fixed-price work is billed per accepted stage, hourly work with a report of hours. Invoices are due in 15 days.</p></div>
-          <div class="faq__item"><h3>Who owns the code after development?</h3><p>You do, once it is paid for. Tools and libraries I had before stay mine, and you get a permanent licence to use them in your product.</p></div>
-          <div class="faq__item"><h3>Where is the development work done?</h3><p>Remotely, in Yerevan, Armenia (UTC+4), unless a statement of work says otherwise. Tax forms are provided on request.</p></div>
-          <div class="faq__item"><h3>How do you handle data security?</h3><p>Everything you share stays confidential for three years after the agreement ends, and source code for as long as it is secret. Personal data is handled only on your written instructions.</p></div>
-          <div class="faq__item"><h3>Can we stop development or support?</h3><p>Yes. Either side can end the agreement or a statement of work with 30 days’ written notice. You pay for the work done up to that day.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
+<section class="section foot" id="problems" aria-labelledby="problems-h" style="--h: 1; --hm: 1">
+  <div class="wrap">
+    <div class="section-head"><h2 id="problems-h">Problems software and automation fix</h2></div>
+    <div class="grid cards cards--plain"><article class="card span-6"><span class="ico" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></g></svg></span><h3>Systems that do not share data</h3><p>Orders sit in one tool and invoices in another, so someone copies records between them by hand every day.</p></article><article class="card span-6"><span class="ico" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></g></svg></span><h3>Manual work that repeats</h3><p>Status emails, document checks and spreadsheet reports take hours that a workflow could handle with a person approving the result.</p></article><article class="card span-6"><span class="ico" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3v16a2 2 0 0 0 2 2h16m-3-4V9m-5 8V5M8 17v-3"/></svg></span><h3>Figures that arrive late</h3><p>Owners wait for a weekly export to see sales, costs or delays, and two reports often disagree.</p></article><article class="card span-6"><span class="ico" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12l2 2l4-4"/></g></svg></span><h3>Technical risk nobody has checked</h3><p>Old dependencies, open admin panels and email that fails SPF checks stay unnoticed until something breaks.</p></article></div>
+  </div>
+</section>
+<section class="section footm" id="competencies" aria-labelledby="competencies-h" style="--h: 1; --hm: 2">
+  <div class="wrap">
+    <div class="section-head section-head--more"><h2 id="competencies-h">Services in seven areas</h2><p class="more-link"><a class="link" href="/services/">All 15 services</a></p></div>
+    <div class="grid grid--top split"><div class="span-6 comp-links"><a class="svc-link svc-link--row" href="/services/artificial-intelligence/"><span class="svc-link__body"><span class="svc-link__name">AI &amp; Automation<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></span><span class="svc-link__text">Assistants on the Claude API, document reading, voice input and workflows that remove repeated manual steps.</span></span><span class="ico" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594zM20 2v4m2-2h-4"/><circle cx="4" cy="20" r="2"/></g></svg></span></a><a class="svc-link svc-link--row" href="/services/custom-software-development/"><span class="svc-link__body"><span class="svc-link__name">Software Engineering<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></span><span class="svc-link__text">Web, mobile and server applications built in your repository, with tests and deployment notes.</span></span><span class="ico" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m16 18l6-6l-6-6M8 6l-6 6l6 6"/></svg></span></a><a class="svc-link svc-link--row" href="/services/enterprise-systems/"><span class="svc-link__body"><span class="svc-link__name">Enterprise Systems<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></span><span class="svc-link__text">CRM, ERP, warehouse and transport systems built to your process or connected to the ones you run.</span></span><span class="ico" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3zM7 16.5l-4.74-2.85M7 16.5l5-3m-5 3v5.17m5-8.17V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5zm5 3l-5-3m5 3l4.74-2.85M17 16.5v5.17"/><path d="M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3l5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0zM12 8L7.26 5.15M12 8l4.74-2.85M12 13.5V8"/></g></svg></span></a><a class="svc-link svc-link--row" href="/services/cybersecurity/"><span class="svc-link__body"><span class="svc-link__name">Cybersecurity<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></span><span class="svc-link__text">Reviews of code, servers, access rights and email domains, carried out only with your written permission.</span></span><span class="ico" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12l2 2l4-4"/></g></svg></span></a><a class="svc-link svc-link--row" href="/services/digital-design/"><span class="svc-link__body"><span class="svc-link__name">Digital Design<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></span><span class="svc-link__text">Interfaces for staff and customers, from user flows to a component library handed to developers.</span></span><span class="ico" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z"/><path d="m18 13l-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 15.879a1 1 0 0 0 .776.746L13 18M2.3 2.3l7.286 7.286"/><circle cx="11" cy="11" r="2"/></g></svg></span></a><a class="svc-link svc-link--row" href="/services/cloud-devops/"><span class="svc-link__body"><span class="svc-link__name">Cloud &amp; Infrastructure<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></span><span class="svc-link__text">Linux servers, deployment, monitoring and backups with a restore that has been tested.</span></span><span class="ico" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><path d="M6 6h.01M6 18h.01"/></g></svg></span></a><a class="svc-link svc-link--row" href="/services/technology-consulting/"><span class="svc-link__body"><span class="svc-link__name">Consulting<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></span><span class="svc-link__text">Audits, roadmaps, build-or-buy decisions, estimates and due diligence.</span></span><span class="ico" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76l-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"/></g></svg></span></a></div><div class="span-6 start-7"><div class="panel vis" role="img" aria-label="Seven service areas around one business: AI &amp; Automation, Software Engineering, Enterprise Systems, Cybersecurity, Digital Design, Cloud &amp; Infrastructure, Consulting"><div class="dg" data-diagram-phone='{&quot;layout&quot;: &quot;hub&quot;, &quot;alt&quot;: &quot;Seven service areas around one business: AI &amp; Automation, Software Engineering, Enterprise Systems, Cybersecurity, Digital Design, Cloud &amp; Infrastructure, Consulting&quot;, &quot;motion&quot;: {&quot;pulse&quot;: &quot;none&quot;}, &quot;center&quot;: {&quot;label&quot;: &quot;Your business&quot;, &quot;icon&quot;: &quot;ui:building-2&quot;, &quot;kindCompact&quot;: &quot;core-pill&quot;}, &quot;spokes&quot;: [{&quot;label&quot;: &quot;AI&quot;, &quot;icon&quot;: &quot;ui:sparkles&quot;, &quot;cap&quot;: false}, {&quot;label&quot;: &quot;Software&quot;, &quot;icon&quot;: &quot;ui:code&quot;, &quot;cap&quot;: false}, {&quot;label&quot;: &quot;Enterprise&quot;, &quot;icon&quot;: &quot;ui:boxes&quot;, &quot;cap&quot;: false}, {&quot;label&quot;: &quot;Cybersecurity&quot;, &quot;icon&quot;: &quot;ui:shield-check&quot;, &quot;cap&quot;: false}, {&quot;label&quot;: &quot;Digital&quot;, &quot;icon&quot;: &quot;ui:pen-tool&quot;, &quot;cap&quot;: false}, {&quot;label&quot;: &quot;Cloud&quot;, &quot;icon&quot;: &quot;ui:server&quot;, &quot;cap&quot;: false}, {&quot;label&quot;: &quot;Consulting&quot;, &quot;icon&quot;: &quot;ui:compass&quot;, &quot;cap&quot;: false}]}' data-dg-still data-diagram='{&quot;layout&quot;: &quot;hub&quot;, &quot;alt&quot;: &quot;Seven service areas around one business: AI &amp; Automation, Software Engineering, Enterprise Systems, Cybersecurity, Digital Design, Cloud &amp; Infrastructure, Consulting&quot;, &quot;motion&quot;: {&quot;pulse&quot;: &quot;none&quot;}, &quot;center&quot;: {&quot;label&quot;: &quot;Your business&quot;, &quot;icon&quot;: &quot;ui:building-2&quot;, &quot;kindCompact&quot;: &quot;core-pill&quot;}, &quot;spokes&quot;: [{&quot;label&quot;: &quot;AI&quot;, &quot;icon&quot;: &quot;ui:sparkles&quot;, &quot;kindCompact&quot;: &quot;pill&quot;}, {&quot;label&quot;: &quot;Software&quot;, &quot;icon&quot;: &quot;ui:code&quot;, &quot;kindCompact&quot;: &quot;pill&quot;}, {&quot;label&quot;: &quot;Enterprise&quot;, &quot;icon&quot;: &quot;ui:boxes&quot;, &quot;kindCompact&quot;: &quot;pill&quot;}, {&quot;label&quot;: &quot;Cybersecurity&quot;, &quot;icon&quot;: &quot;ui:shield-check&quot;, &quot;kindCompact&quot;: &quot;pill&quot;}, {&quot;label&quot;: &quot;Digital&quot;, &quot;icon&quot;: &quot;ui:pen-tool&quot;, &quot;kindCompact&quot;: &quot;pill&quot;}, {&quot;label&quot;: &quot;Cloud&quot;, &quot;icon&quot;: &quot;ui:server&quot;, &quot;kindCompact&quot;: &quot;pill&quot;}, {&quot;label&quot;: &quot;Consulting&quot;, &quot;icon&quot;: &quot;ui:compass&quot;, &quot;kindCompact&quot;: &quot;pill&quot;}]}'></div></div></div></div>
+  </div>
+</section>
+<section class="section foot" id="solutions" aria-labelledby="solutions-h" style="--h: 1; --hm: 1">
+  <div class="wrap">
+    <div class="section-head"><h2 id="solutions-h">Solutions we build</h2></div>
+    <div class="grid grid--top"><div class="span-6"><ul class="rows rows--caps"><li class="no-ico"><div class="rows__body"><span class="rows__name">AI assistant for staff or customers</span><p>Answers from your documents, drafts replies and asks a person before it sends anything.</p></div></li><li class="no-ico"><div class="rows__body"><span class="rows__name">Order and dispatch system</span><p>Request, price, assignment, tracking, proof of delivery and invoice in one flow.</p></div></li><li class="no-ico"><div class="rows__body"><span class="rows__name">Document intake</span><p>PDFs and photos of invoices or delivery notes turned into structured records your team can check.</p></div></li><li class="no-ico"><div class="rows__body"><span class="rows__name">Owner dashboard</span><p>Sales, costs and operational figures from your own databases, refreshed on a schedule.</p></div></li><li class="no-ico"><div class="rows__body"><span class="rows__name">Security and email review</span><p>Access, dependencies, server settings and SPF, DKIM and DMARC records checked, then fixed.</p></div></li></ul></div><div class="span-6 start-7 stack-4"><h3 class="t-card">Solutions by industry</h3><div class="ind-links"><a class="related__link" href="/industries/logistics-transportation/"><span class="ico" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2m10 0H9m10 0h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></g></svg></span><span>Logistics &amp; transportation</span><svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="related__link" href="/industries/warehousing-fulfillment/"><span class="ico" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11"/><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8zM6 13h12M6 17h12"/></g></svg></span><span>Warehousing &amp; fulfillment</span><svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="related__link" href="/industries/restaurants-food-service/"><span class="ico" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20m14-7V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2zm0 0v7"/></svg></span><span>Restaurants &amp; food service</span><svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="related__link" href="/industries/retail-ecommerce/"><span class="ico" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M16 10a4 4 0 0 1-8 0M3.103 6.034h17.794"/><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"/></g></svg></span><span>Retail &amp; e-commerce</span><svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="related__link" href="/industries/banking-fintech/"><span class="ico" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 18v-7m1.12-8.802a2 2 0 0 1 1.76.006l7.866 3.847c.476.233.31.949-.22.949H3.474c-.53 0-.695-.716-.22-.949zM14 18v-7m4 7v-7M3 22h18M6 18v-7"/></svg></span><span>Banking &amp; FinTech</span><svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="related__link" href="/industries/real-estate-construction/"><span class="ico" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M10 12h4m-4-4h4m0 13v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></g></svg></span><span>Real estate &amp; construction</span><svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div><p class="t-small muted">Our own experience includes logistics. The other industries are solutions we build.</p></div></div>
+  </div>
+</section>
+<section class="section ground-inverse foot" id="approach" aria-labelledby="approach-h" style="--h: 1; --hm: 1" data-moment="iris-opens" data-moment-opts='{"from": "base"}'>
+  <div class="wrap">
+    <div class="section-head stack-4"><h2 id="approach-h">The process, from review to support</h2></div>
+    <ol class="steps-row steps-row--5"><li class="stack-2"><span class="step-num">01</span><p class="step__t">Request</p><p>You describe the task by email: what you need, by when, and where the code lives now.</p></li><li class="stack-2"><span class="step-num">02</span><p class="step__t">Statement of work</p><p>You receive the scope, exclusions, deadline, price and acceptance criteria, and work starts once both sides sign.</p></li><li class="stack-2"><span class="step-num">03</span><p class="step__t">Build</p><p>Code and tests land in your repository in stages you can follow.</p></li><li class="stack-2"><span class="step-num">04</span><p class="step__t">Acceptance</p><p>You check each stage against the agreed criteria, and an accepted stage is invoiced.</p></li><li class="stack-2"><span class="step-num">05</span><p class="step__t">Warranty and support</p><p>Defects found in the first 30 days after acceptance are fixed free of charge; support after that has its own statement of work.</p></li></ol>
+  </div>
+</section>
+<section class="section foot" id="product" aria-labelledby="product-h" style="--h: 1; --hm: 1">
+  <div class="wrap">
+    <div class="section-head"><h2 id="product-h">Our own product</h2></div>
+    <div class="grid grid--top product-row"><div class="span-6 stack-5 prose"><p>Endless Assistant is our own product: one conversation for plans, money, calendar, habits and health. You say or type it, and Endless logs it, does the math and reminds you. It works on iPhone, Android and a computer, and its server is in Frankfurt.</p><div class="btn-row"><a class="btn btn--secondary" href="/products/">About Endless Assistant</a><a class="link" href="https://www.endlessassistant.com" rel="noopener">endlessassistant.com</a></div></div><div class="span-6 start-7 product-art" data-fx="gradient-mesh" data-fx-seed="23" data-fx-palette='{"bg":"#14213a","surface":"#22324b","ink":"#f4f5f7","muted":"#939aa4","accent":"#8a6a2f"}' data-fx-params='{"speed":0.05,"calm":0.3,"calmX":0.55,"calmY":0.45,"tint":0.35,"relief":0.4}' role="img" aria-label="A conversation with Endless Assistant: a reminder set and an expense logged"><div class="ly-piece ly-piece--card" aria-hidden="true"><div class="ui ui-panel ui-chat" data-ui="chat">
+  <div class="ui-head"><span class="ui-agent" aria-hidden="true"></span><div class="ui-title">Endless</div><span class="ui-chat__online">Online</span><span class="ui-spacer"></span></div>
+  <div class="ui-chat__body">
+    <div class="ui-chat__day">Today, 9:41</div>
+    <div class="ui-msg ui-msg--me" data-chat-q><span class="ui-msg__text">Remind me to call the bank on Monday at&nbsp;10</span></div>
+    <div class="ui-msg ui-msg--bot" data-chat-a><span class="ui-agent ui-msg__av" aria-hidden="true"></span><span class="ui-msg__col"><span class="ui-chat__answer">Done. I will remind you on <b>Monday at 10:00</b>.</span></span></div>
+    <div class="ui-msg ui-msg--me"><span class="ui-msg__text">Spent 24 on lunch</span></div>
+    <div class="ui-msg ui-msg--bot"><span class="ui-agent ui-msg__av" aria-hidden="true"></span><span class="ui-msg__col"><span class="ui-chat__answer">Logged under <b>Food</b>.</span></span></div>
+  </div>
+  <div class="ui-chat__input"><span class="ui-chat__ph">Write a message</span><span class="ui-chat__send" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M8 13V3.5M3.8 7.5 8 3.3l4.2 4.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+</div></div></div></div>
+  </div>
+</section>
+<section class="section foot" id="engagement" aria-labelledby="engagement-h" style="--h: 1; --hm: 1">
+  <div class="wrap">
+    <div class="section-head section-head--more"><h2 id="engagement-h">Engagement and pricing models</h2><p class="more-link"><a class="link" href="/engagement-models/">Engagement models in detail</a></p></div>
+    <div class="grid cards cards--plain"><article class="card span-6"><span class="ico" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 17V7m4 1h-6a2 2 0 0 0 0 4h4a2 2 0 0 1 0 4H8"/><path d="M4 3a1 1 0 0 1 1-1a1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1a1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2a1 1 0 0 1-1-1z"/></g></svg></span><h3>Fixed-price audit</h3><p>A set scope, a written report and a price agreed before the work starts.</p></article><article class="card span-6"><span class="ico" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528"/></svg></span><h3>Milestone project</h3><p>A fixed price for each stage, invoiced after you accept it.</p></article><article class="card span-6"><span class="ico" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></g></svg></span><h3>Time and materials</h3><p>An hourly rate with a report of hours each month.</p></article><article class="card span-6"><span class="ico" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M3 12a9 9 0 0 1 9-9a9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5m5 4a9 9 0 0 1-9 9a9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></g></svg></span><h3>Monthly retainer</h3><p>Agreed hours each month for support and further development.</p></article></div>
+  </div>
+</section>
+<section class="section footm" id="faq" aria-labelledby="faq-h" style="--h: 1; --hm: 2">
+  <div class="wrap">
+    <div class="section-head"><h2 id="faq-h">Questions</h2></div>
+    <div class="faq faq--2"><details open><summary>Who does the work?</summary><p>Armen Chichakyan, the founder, leads every project and writes the code himself. When a task needs another specialist, such as a designer or a penetration tester, he brings in someone he has worked with, under the same confidentiality terms, and tells you before they start.</p></details><details open><summary>Who owns the code?</summary><p>You do, once it is paid for. Tools and libraries we had before the project stay ours, and you receive a permanent licence to use them in your product.</p></details><details open><summary>How is the price set?</summary><p>Each statement of work sets either a fixed price per stage or an hourly rate. A fixed-price stage is invoiced after you accept it; hourly work is invoiced monthly. Invoices are in US dollars, paid by bank transfer and due 15 days after you receive them.</p></details><details open><summary>Where are you based, and in which hours?</summary><p>Based in Yerevan, Armenia. We work remotely, in UTC+4. Hours for calls and support are set in the statement of work and can overlap with European or US mornings.</p></details><details open><summary>Can you take over a system another team built?</summary><p>Yes. We start with a paid review of the code and a list of risks, then propose the order of work. That review is often the first statement of work.</p></details></div><div class="related related--row"><p class="t-label">Read next</p><div class="related__links"><a class="related__link" href="/process/"><span class="ico" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></g></svg></span><span>How we work</span><svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="related__link" href="/engagement-models/"><span class="ico" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5M10 9H8m8 4H8m8 4H8"/></g></svg></span><span>Engagement models</span><svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="related__link" href="/technologies/"><span class="ico" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 22v-5m3-9V2m2 6a1 1 0 0 1 1 1v4a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1zM9 8V2"/></svg></span><span>Technologies</span><svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="related__link" href="/contact/"><span class="ico" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></svg></span><span>Contact</span><svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div></div>
+  </div>
+</section>
 </main>
-
 <footer class="footer closing" id="contact" aria-labelledby="close-h">
   <div class="wrap">
-    <div class="closing__cta close--word">
+    <div class="closing__cta close--type">
       <div class="section-head--split">
-        <div><h2 id="close-h">Send the task for an estimate</h2><p class="t-lead">A statement of work with scope, deadline and price within five business days.</p></div>
-        <a class="btn btn--primary" href="mailto:armen@itchichakyan.com?subject=Estimate%20request">Request an estimate<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+        <div class="stack-4"><h2 id="close-h">Send your task for an estimate</h2><p class="t-lead">Describe what you need and by when, and once the scope is clear you receive a statement of work with scope, deadline and price.</p></div>
+        <div class="contact-actions">
+          <a class="btn btn--primary" href="mailto:armen@itchichakyan.com?subject=Estimate%20request">Write an email<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+          <button class="btn btn--secondary copy-email" type="button" data-copy="armen@itchichakyan.com"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M10.5 3.5v-.5a1.5 1.5 0 0 0-1.5-1.5H4A1.5 1.5 0 0 0 2.5 3v5A1.5 1.5 0 0 0 4 9.5h.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span data-copy-label>Copy armen@itchichakyan.com</span></button>
+          <p class="t-small muted copy-status" data-copy-status role="status"></p>
+        </div>
       </div>
-      <p class="close__word" aria-hidden="true">ITChichakyan</p>
     </div>
     <div class="closing__links">
-      <div class="grid">
-        <div class="span-4 stack-4">
-          <a class="nav__logo" href="#top"><span class="mark mark--initial" aria-hidden="true">I</span>ITChichakyan</a>
-        </div>
-        <div class="span-2 start-9 footer__col"><h3>Site</h3><ul><li><a href="#services">Services</a></li><li><a href="#process">Process</a></li><li><a href="#questions">Terms</a></li></ul></div>
-        <div class="span-2 start-11 footer__col"><h3>Contact</h3><ul><li><a href="mailto:armen@itchichakyan.com">Email</a></li><li>Yerevan, Armenia</li></ul></div>
+      <div class="grid footer-grid">
+        <div class="span-3 stack-4 footer__brand"><a class="nav__logo footer__logo" href="/" aria-label="ITChichakyan, home"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="-2 -31 275.5 41" class="logo"><rect x="0" y="-31" width="54.61" height="38" rx="5" fill="currentColor"/><path d="M7.61 0.0V-4.97H11.50V-23.14H7.61V-28.12H21.43V-23.14H17.54V-4.97H21.43V0.0Z M33.79 0.0V-23.02H23.85V-28.12H49.80V-23.02H39.82V0.0Z" fill="var(--logo-ground, #fff)"/><g transform="translate(-4 0)"><path d="M77.68 0.48Q73.64 0.48 70.61 -1.37Q67.59 -3.23 65.92 -6.54Q64.25 -9.85 64.25 -14.17Q64.25 -18.40 65.86 -21.65Q67.47 -24.90 70.47 -26.75Q73.47 -28.60 77.64 -28.60Q82.00 -28.60 85.20 -26.37Q88.40 -24.14 89.44 -19.68L85.06 -18.65Q84.29 -21.95 82.32 -23.53Q80.34 -25.11 77.59 -25.11Q74.79 -25.11 72.81 -23.70Q70.84 -22.28 69.79 -19.80Q68.74 -17.32 68.74 -14.07Q68.74 -10.78 69.82 -8.28Q70.89 -5.78 72.84 -4.39Q74.79 -3.00 77.46 -3.00Q80.36 -3.00 82.44 -4.73Q84.52 -6.47 85.13 -9.57L89.63 -8.45Q88.48 -4.10 85.27 -1.81Q82.06 0.48 77.68 0.48Z M93.17 0.0V-29.29H97.14V-16.13L96.81 -16.99Q97.66 -19.02 99.47 -20.29Q101.28 -21.57 103.88 -21.57Q106.17 -21.57 107.77 -20.54Q109.37 -19.51 110.22 -17.63Q111.06 -15.75 111.06 -13.16V0.0H107.10V-12.79Q107.10 -15.44 106.18 -16.91Q105.26 -18.38 102.88 -18.38Q100.27 -18.38 98.70 -16.50Q97.14 -14.61 97.14 -10.82V0.0Z M115.46 0.0V-21.09H119.43V0.0ZM117.44 -24.35Q116.14 -24.35 115.28 -25.22Q114.41 -26.09 114.41 -27.38Q114.41 -28.70 115.28 -29.56Q116.14 -30.42 117.44 -30.42Q118.76 -30.42 119.62 -29.56Q120.48 -28.70 120.48 -27.38Q120.48 -26.09 119.62 -25.22Q118.76 -24.35 117.44 -24.35Z M133.50 0.48Q130.43 0.48 128.19 -0.86Q125.95 -2.21 124.74 -4.68Q123.53 -7.16 123.53 -10.54Q123.53 -13.93 124.74 -16.40Q125.95 -18.88 128.19 -20.22Q130.42 -21.57 133.49 -21.57Q135.79 -21.57 137.64 -20.73Q139.50 -19.89 140.80 -18.30Q142.09 -16.71 142.66 -14.44L138.73 -13.48Q138.22 -15.89 136.88 -17.15Q135.54 -18.41 133.48 -18.41Q130.72 -18.41 129.26 -16.33Q127.80 -14.25 127.80 -10.53Q127.80 -6.79 129.26 -4.73Q130.71 -2.67 133.48 -2.67Q135.52 -2.67 136.85 -3.87Q138.18 -5.08 138.74 -7.40L142.61 -6.45Q142.16 -4.76 141.30 -3.48Q140.44 -2.19 139.26 -1.30Q138.08 -0.42 136.63 0.02Q135.17 0.48 133.50 0.48Z M146.38 0.0V-29.29H150.35V-16.13L150.01 -16.99Q150.87 -19.02 152.68 -20.29Q154.49 -21.57 157.09 -21.57Q159.38 -21.57 160.98 -20.54Q162.57 -19.51 163.42 -17.63Q164.27 -15.75 164.27 -13.16V0.0H160.30V-12.79Q160.30 -15.44 159.38 -16.91Q158.46 -18.38 156.08 -18.38Q153.47 -18.38 151.91 -16.50Q150.35 -14.61 150.35 -10.82V0.0Z M174.21 0.47Q172.12 0.47 170.53 -0.30Q168.94 -1.08 168.05 -2.49Q167.16 -3.90 167.16 -5.76Q167.16 -7.76 168.33 -9.36Q169.49 -10.95 171.87 -11.88Q174.25 -12.81 177.87 -12.81H181.24L180.89 -12.41V-13.58Q180.89 -16.00 179.94 -17.26Q178.99 -18.53 176.78 -18.53Q174.69 -18.53 173.56 -17.44Q172.44 -16.35 172.33 -14.49L168.03 -15.38Q168.25 -17.09 169.39 -18.49Q170.52 -19.90 172.47 -20.74Q174.41 -21.58 177.04 -21.58Q179.66 -21.58 181.36 -20.63Q183.06 -19.68 183.89 -17.82Q184.72 -15.95 184.72 -13.18V-4.22Q184.72 -3.57 184.90 -3.36Q185.09 -3.14 185.69 -3.14H186.82V0.0H184.54Q182.96 0.0 181.98 -0.91Q181.01 -1.83 181.01 -3.33V-4.68L181.64 -4.58Q181.34 -3.75 180.78 -2.87Q180.22 -2.00 179.33 -1.23Q178.44 -0.47 177.18 0.00Q175.91 0.47 174.21 0.47ZM175.20 -2.59Q176.76 -2.59 178.05 -3.34Q179.35 -4.10 180.13 -5.68Q180.91 -7.27 180.91 -9.77V-10.02H177.84Q175.38 -10.02 173.98 -9.37Q172.57 -8.73 171.99 -7.78Q171.41 -6.84 171.41 -5.90Q171.41 -5.02 171.81 -4.27Q172.22 -3.51 173.06 -3.05Q173.89 -2.59 175.20 -2.59Z M190.40 0.0V-29.29H194.37V-12.01L203.80 -21.09H208.86L200.36 -13.11L209.07 0.0H204.48L197.56 -10.43L194.37 -7.43V0.0Z M213.39 7.61V4.46H216.69Q217.06 4.46 217.26 4.25Q217.45 4.04 217.63 3.56L219.03 -0.41L218.70 1.25L210.03 -21.09H214.47L220.85 -2.31L220.16 -2.45L226.52 -21.09H230.93L220.94 4.95Q220.43 6.26 219.35 6.94Q218.27 7.61 217.00 7.61Z M239.60 0.47Q237.52 0.47 235.92 -0.30Q234.33 -1.08 233.44 -2.49Q232.55 -3.90 232.55 -5.76Q232.55 -7.76 233.72 -9.36Q234.89 -10.95 237.26 -11.88Q239.64 -12.81 243.26 -12.81H246.63L246.28 -12.41V-13.58Q246.28 -16.00 245.33 -17.26Q244.39 -18.53 242.17 -18.53Q240.08 -18.53 238.96 -17.44Q237.83 -16.35 237.72 -14.49L233.42 -15.38Q233.64 -17.09 234.78 -18.49Q235.92 -19.90 237.86 -20.74Q239.80 -21.58 242.43 -21.58Q245.06 -21.58 246.75 -20.63Q248.45 -19.68 249.28 -17.82Q250.11 -15.95 250.11 -13.18V-4.22Q250.11 -3.57 250.30 -3.36Q250.48 -3.14 251.09 -3.14H252.21V0.0H249.94Q248.35 0.0 247.38 -0.91Q246.40 -1.83 246.40 -3.33V-4.68L247.03 -4.58Q246.73 -3.75 246.17 -2.87Q245.61 -2.00 244.73 -1.23Q243.84 -0.47 242.57 0.00Q241.31 0.47 239.60 0.47ZM240.60 -2.59Q242.15 -2.59 243.45 -3.34Q244.74 -4.10 245.52 -5.68Q246.31 -7.27 246.31 -9.77V-10.02H243.24Q240.78 -10.02 239.37 -9.37Q237.97 -8.73 237.39 -7.78Q236.80 -6.84 236.80 -5.90Q236.80 -5.02 237.21 -4.27Q237.61 -3.51 238.45 -3.05Q239.29 -2.59 240.60 -2.59Z M255.78 0.0V-21.09H259.55V-16.30L259.41 -17.16Q260.28 -19.05 262.08 -20.31Q263.88 -21.57 266.46 -21.57Q268.76 -21.57 270.37 -20.54Q271.97 -19.51 272.82 -17.63Q273.67 -15.75 273.67 -13.16V0.0H269.70V-12.87Q269.70 -15.38 268.72 -16.88Q267.74 -18.38 265.47 -18.38Q262.96 -18.38 261.35 -16.42Q259.75 -14.46 259.75 -10.66V0.0Z" fill="currentColor"/></g></svg></a><p class="t-small muted">Full-cycle technology and AI solutions.</p></div>
+        <div class="span-3 start-4 footer__col"><h3>Services</h3><ul><li><a href="/services/artificial-intelligence/">AI engineering</a></li><li><a href="/services/business-automation/">Business automation</a></li><li><a href="/services/custom-software-development/">Custom software</a></li><li><a href="/services/web-development/">Web development</a></li><li><a href="/services/mobile-app-development/">Mobile apps</a></li><li><a href="/services/software-testing/">QA &amp; testing</a></li><li><a href="/services/">All services</a></li></ul></div>
+        <div class="span-2 start-7 footer__col"><h3>Industries</h3><ul><li><a href="/industries/logistics-transportation/">Logistics &amp; transportation</a></li><li><a href="/industries/warehousing-fulfillment/">Warehousing &amp; fulfillment</a></li><li><a href="/industries/restaurants-food-service/">Restaurants &amp; food service</a></li><li><a href="/industries/retail-ecommerce/">Retail &amp; e-commerce</a></li><li><a href="/industries/">All industries</a></li></ul></div>
+        <div class="span-2 start-9 footer__col"><h3>Company</h3><ul><li><a href="/process/">How we work</a></li><li><a href="/engagement-models/">Engagement models</a></li><li><a href="/technologies/">Technologies</a></li><li><a href="/products/">Products</a></li><li><a href="/about/">About</a></li></ul></div>
+        <div class="span-2 start-11 footer__col"><h3>Contact</h3><ul><li><a href="/contact/">Contact page</a></li><li><a href="mailto:armen@itchichakyan.com?subject=Estimate%20request">Email</a></li><li>Yerevan, Armenia</li><li>Remote, UTC+4</li></ul></div>
       </div>
       <div class="footer__legal">
-        <span>&copy; 2026 Armen Chichakyan</span>
+        <span>&copy; 2026 ITChichakyan</span>
+        <span class="footer__policies"><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a></span>
         <div class="socials"></div>
       </div>
     </div>
   </div>
 </footer>
-
-<script type="module" src="assets/system.js"></script>
-<script type="module" src="assets/motion/motion.js"></script>
-<script type="module" src="assets/layout/layout.js"></script>
-<script type="module" src="assets/diagrams/mount.js"></script>
+<script>if(matchMedia("(max-width: 639px)").matches)document.querySelectorAll("[data-diagram-phone]").forEach(function(e){e.setAttribute("data-diagram",e.getAttribute("data-diagram-phone"))})</script>
+<script type="module" src="/assets/system.js"></script>
+<script type="module" src="/assets/motion/motion.js"></script>
+<script type="module" src="/assets/layout/layout.js"></script>
+<script type="module" src="/assets/diagrams/mount.js"></script>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>

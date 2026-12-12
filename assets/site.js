@@ -1,0 +1,26 @@
+// itchichakyan.com: the Copy buttons for the email address, and the old one-page anchors sent to their new pages.
+(() => {
+  const old = { services: '/services/', process: '/process/', questions: '/process/', contact: '/contact/' };
+  const h = location.hash.slice(1);
+  if (location.pathname === '/' && old[h] && !document.getElementById(h + '-h')) location.replace(old[h]);
+
+  document.querySelectorAll('[data-copy]').forEach(btn => {
+    const label = btn.querySelector('[data-copy-label]');
+    const was = label ? label.textContent : '';
+    const status = btn.closest('section, footer')?.querySelector('[data-copy-status]');
+    btn.addEventListener('click', async () => {
+      const text = btn.dataset.copy;
+      let ok = false;
+      try { await navigator.clipboard.writeText(text); ok = true; } catch (e) {
+        const t = document.createElement('textarea'); t.value = text; t.setAttribute('readonly', '');
+        t.style.position = 'fixed'; t.style.opacity = '0'; document.body.append(t); t.select();
+        try { ok = document.execCommand('copy'); } catch (e2) { ok = false; }
+        t.remove();
+      }
+      if (label) label.textContent = ok ? 'Copied' : text;
+      if (status) status.textContent = ok ? 'The address is copied.' : 'Copying is blocked here: select the address and copy it.';
+      btn.classList.toggle('is-copied', ok);
+      setTimeout(() => { if (label) label.textContent = was; btn.classList.remove('is-copied'); if (status) status.textContent = ''; }, 2400);
+    });
+  });
+})();
