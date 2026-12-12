@@ -44,3 +44,22 @@ document.addEventListener('click', e => {
   if (!b) return;
   b.parentElement.querySelectorAll('.dg-pause, .ui-pause').forEach(inner => { if (inner !== b && inner.parentElement !== b.parentElement) inner.click(); });
 });
+
+/* review 3-12: the iris opens with the scroll; a section reached by a jump (an anchor, End, a reload mid-page)
+   or one that cannot scroll further up the screen (the page's end) shows its finished frame at once */
+(() => {
+  const iris = [...document.querySelectorAll('[data-moment="iris-opens"]')];
+  if (!iris.length) return;
+  const seen = s => { const r = s.getBoundingClientRect(); return r.top < innerHeight && r.bottom > 0; };
+  const openSeen = () => iris.forEach(s => { if (seen(s)) s.classList.add('mo-io--jumped'); });
+  let last = scrollY, idle;
+  addEventListener('scroll', () => {
+    const d = Math.abs(scrollY - last); last = scrollY;
+    if (d > innerHeight * 0.6) openSeen();
+    iris.forEach(s => { if (s.getBoundingClientRect().top > innerHeight) s.classList.remove('mo-io--jumped'); });
+    clearTimeout(idle);
+    idle = setTimeout(() => { if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) openSeen(); }, 120);
+  }, { passive: true });
+  addEventListener('hashchange', () => requestAnimationFrame(openSeen));
+  addEventListener('load', () => { if (location.hash || scrollY > 0) requestAnimationFrame(openSeen); });
+})();

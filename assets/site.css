@@ -756,7 +756,6 @@ main > section#list:has(.svc-cell) > .wrap > .dark-cells { flex: 0 0 auto !impor
 main > section#list .svc-cell { scroll-margin-top: calc(var(--nav, 72px) + 24px); }
 .apps-note { margin: 0; }
 .footer__top { margin-top: var(--s-6); }
-.footer__top a { color: inherit; display: inline-flex; min-height: 44px; align-items: center; }
 /* capabilities (Armen, 12.12): natural height, no stretching to a screen */
 main > section#capabilities { height: auto !important; min-height: 0 !important; }
 
@@ -793,8 +792,6 @@ main > section:not(.hero) .cards { align-items: stretch !important; }
 .rows--2col > li:nth-child(-n+2) { padding-top: 0; }
 /* review 3: the closing call stands apart from the footer */
 .closing__links { margin-top: var(--s-8); }
-.footer__top { font: inherit; text-transform: none; letter-spacing: 0; margin-top: var(--s-2); }
-.footer__top a { color: inherit; }
 @media (min-width: 1024px) and (max-width: 1279px) { .hero__art--page > .ly-piece--dg > .dg { zoom: 0.85; } }
 @media (min-width: 1024px) and (max-width: 1279px) { .hero__art--page > .ly-piece--dg > .dg[data-layout="hub"] { zoom: 0.78; } }
 @media (min-width: 1400px) { .hero__art--page > .ly-piece--dg > .dg[data-layout="hub"] { zoom: 1.12; } .hero__art--page > .ly-piece--dg > .dg[data-layout="lanes"] { zoom: 1.3; } }
@@ -807,3 +804,7 @@ main > section:not(.hero) .cards { align-items: stretch !important; }
 /* review 3-11: one pause on a first-screen picture: the frame's; a fragment's own pause inside it is hidden (the frame's button forwards to it) */
 .hero__art--page:has(> .loop-pause) .ui-pause:not(.hero__art--page > .loop-pause) { display: none !important; }
 @media (max-width: 340px) { .hero--page .hero__art--page > .ly-piece--dg > .dg:not([data-layout="hub"]) { zoom: 0.86; } }
+/* review 3-12: a section reached by a jump shows its finished frame */
+.mo-io--jumped .mo-io__stage { display: none !important; }
+.mo-io--jumped .wrap [style*="opacity"] { opacity: 1 !important; }
+@media (max-width: 380px) { .hero--page .hero__art--page.hero__art--ui:has(.ui-doc) { height: auto !important; min-height: 280px; } .hero--page .hero__art--page.hero__art--ui:has(.ui-doc) > * { position: relative; } }
