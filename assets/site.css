@@ -833,3 +833,8 @@ footer.closing .closing__links { margin-top: var(--s-9, 96px) !important; }
 .footer__legal > span:first-child { display: inline-flex; align-items: center; min-height: 44px; }
 footer.closing--links-only .closing__links { margin-top: 0 !important; }
 @media (max-width: 639px) { .footer__legal { column-gap: var(--s-4); } .footer__legal .footer__policies { gap: var(--s-4); } }
+/* review 4-3: the Technologies group heading reads as a link: link colour and the arrow */
+.footer h3.footer__group a { color: var(--ink); gap: 6px; }
+.footer h3.footer__group a .m-arrow { width: 12px; height: 12px; }
+/* review 4-2: copyright and policies on one line down to 360 */
+@media (max-width: 379px) { .footer__legal { column-gap: var(--s-3); font-size: 12px; } .footer__legal .footer__policies { gap: var(--s-3); } }
