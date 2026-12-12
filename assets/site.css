@@ -755,7 +755,6 @@ main > section#list:has(.svc-cell) > .wrap > .dark-cells { flex: 0 0 auto !impor
 }
 main > section#list .svc-cell { scroll-margin-top: calc(var(--nav, 72px) + 24px); }
 .apps-note { margin: 0; }
-.footer__top { margin-top: var(--s-6); }
 /* capabilities (Armen, 12.12): natural height, no stretching to a screen */
 main > section#capabilities { height: auto !important; min-height: 0 !important; }
 
@@ -824,3 +823,13 @@ footer.closing .closing__links { margin-top: var(--s-9, 96px) !important; }
 @media (max-width: 639px) { main > section.hero--page { min-height: 0 !important; height: auto !important; } }
 /* the first row of a two-column FAQ starts level */
 @media (min-width: 1024px) { .faq--2 > details:nth-child(-n+2) { padding-top: 0; border-top: 0; } }
+/* footer: Technologies is its own small group under Company, set as a column heading that links (coordinator, 12.12) */
+.footer h3.footer__group { margin-top: var(--s-7); }
+.footer h3.footer__group a { color: inherit; display: inline-flex; align-items: center; min-height: 24px; text-decoration: none; }
+.footer h3.footer__group a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 1023px) { .footer h3.footer__group a { min-height: 44px; } .footer h3.footer__group { margin-top: var(--s-5); margin-bottom: 0; } }
+/* footer bottom line: the copyright and the policy links on one line (coordinator, 12.12) */
+.footer__legal { align-items: center; }
+.footer__legal > span:first-child { display: inline-flex; align-items: center; min-height: 44px; }
+footer.closing--links-only .closing__links { margin-top: 0 !important; }
+@media (max-width: 639px) { .footer__legal { column-gap: var(--s-4); } .footer__legal .footer__policies { gap: var(--s-4); } }
