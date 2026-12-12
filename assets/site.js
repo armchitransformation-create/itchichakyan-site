@@ -24,3 +24,16 @@
     });
   });
 })();
+
+/* reduced motion switched on or off while the page is open: fragments follow at once (diagrams follow on their own) */
+(() => {
+  const mq = matchMedia('(prefers-reduced-motion: reduce)');
+  if (!mq.addEventListener) return;
+  mq.addEventListener('change', async () => {
+    const ui = (await import('/assets/ui/ui.js')).default;
+    document.querySelectorAll('[data-ui]').forEach(el => {
+      if (mq.matches) ui.hold(el);
+      else { el.removeAttribute('data-ui-still'); el.closest('[data-ui-still]')?.removeAttribute('data-ui-still'); ui.restart(el); }
+    });
+  });
+})();

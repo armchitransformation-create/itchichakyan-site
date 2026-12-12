@@ -613,7 +613,6 @@ main > section.ground-inverse .steps-row > li > .step__t { padding-top: 3px; }
 .tech-panel .tech-col { display: flex; flex-direction: column; }
 @media (min-width: 640px) and (max-width: 1023px) { .tech-panel .tech-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 639px) { .tech-panel .tech-cols { display: flex; flex-direction: column; } .tech-panel .tech-col { display: contents; } }
-@media (min-width: 640px) { main > section.section.foot > .wrap > .tech-panel { flex: 1 1 auto; display: flex; flex-direction: column; } main > section.section.foot .tech-panel > .tech-cols { flex: 1 1 auto; } main > section.section.foot .tech-col { justify-content: space-between; } }
 @media (max-width: 639px) { main > section.section > .wrap > .tech-panel:last-child { flex: 1 1 auto; display: flex; flex-direction: column; } main > section.section > .wrap > .tech-panel:last-child > .tech-cols { flex: 1 1 auto; justify-content: space-between; } }
 .tech-panel .tech-group { break-inside: avoid; margin: 0; padding: 0 0 var(--s-2); }
 .tech-panel .tech-head { display: flex; align-items: baseline; justify-content: space-between; padding: var(--s-4) 16px var(--s-1); }
@@ -629,7 +628,6 @@ main > section.ground-inverse .steps-row > li > .step__t { padding-top: 3px; }
   main > section.band-statement.foot .statement__text li + li { margin-top: var(--s-4); }
 }
 .pack__rows { margin-top: var(--s-6); }
-.pack__item { position: relative; } .pack__item > .ico { position: absolute; top: -6px; right: 0; } .pack__item > h3 { padding-right: 48px; min-height: 28px; }
 @media (min-width: 640px) {
   main > section.band-statement.st-xl .statement__text { font-size: clamp(2rem, 3.6vw, 3.25rem); line-height: 1.18; letter-spacing: -.02em; }
   main > section.band-statement.st-l .statement__text { font-size: clamp(1.625rem, 2.6vw, 2.375rem); line-height: 1.25; letter-spacing: -.015em; }
@@ -685,3 +683,52 @@ main > section.ground-inverse .steps-row > li > .step__t { padding-top: 3px; }
 @media (max-width: 639px) { .contact-actions { grid-template-columns: minmax(0, 1fr); } }
 .contact-actions > .btn { max-width: 100%; }
 .copy-email > span { overflow-wrap: anywhere; user-select: all; -webkit-user-select: all; }
+/* rows never drift apart (review 2): a grid of cards fills its rows with taller cards; a dark list sits as one block in the middle of the room under its heading */
+@media (min-width: 640px) {
+  main > section.section.foot .cards { align-items: stretch; }
+  main > section.section.foot .cards > .card { height: 100%; }
+  main > section.band-list > .wrap > .dark-cells:is(:last-child, :not(:last-child)) { align-content: center; }
+}
+/* the stage kicker reads as one line, not as a numbered circle */
+.stage-sheet .step-num { width: auto; height: auto; border: 0; background: none; border-radius: 0; box-shadow: none; display: block; white-space: nowrap; place-items: initial; }
+.stage-sheet .step-num::before, .stage-sheet .step-num::after { display: none; }
+/* page heroes on a phone (review 2, B-1): the picture keeps its own height on any window, it never gives up its room to the copy */
+@media (max-width: 639px) {
+  .hero--page .hero__art--page { flex: none; min-height: 280px; height: auto; }
+  .hero--page .hero__art--page:has(> .ly-piece--dg) { height: 300px; min-height: 300px; }
+}
+/* review 2 */
+/* technologies: each purpose sits right under its neighbour; the panel is as tall as its longest column */
+.tech-panel .tech-cols { align-items: start; }
+.tech-panel .tech-col { justify-content: flex-start; }
+/* home: the product picture no taller than its copy needs; the areas diagram as tall as the list beside it */
+@media (min-width: 1024px) {
+  #product .product-art { height: 440px; min-height: 0; align-self: start; }
+  #competencies .grid--top { align-items: stretch; }
+  #competencies .grid--top > .span-6.start-7 { display: flex; }
+  #competencies .grid--top > .span-6.start-7 > .vis { flex: 1 1 auto; }
+  #competencies .grid--top > .span-6.start-7 > .vis > .dg { height: 100%; }
+}
+/* the code window on a phone: one line number (the new one), no second column */
+@media (max-width: 639px) { .hero--collage .ui-diff__ln > i:first-child { display: none; } }
+/* 404: the main sections as links */
+.hero__links { list-style: none; margin: var(--s-6) 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 var(--gutter); }
+.hero__links a { display: flex; align-items: center; min-height: 44px; border-bottom: 1px solid var(--line); }
+/* legal contents: real links, the whole list on view */
+.hero__art--live { height: auto !important; min-height: 0 !important; display: flex; align-items: center; justify-content: center; padding: var(--s-6) 0; }
+.hero__art--live > .ly-piece--card { position: relative; left: auto; top: auto; translate: none; }
+.legal-toc { margin: var(--s-3) 0 0; padding: 0; list-style: none; display: grid; gap: 2px; }
+.legal-toc a { display: flex; align-items: center; min-height: 32px; color: var(--u-ink, var(--ink)); text-decoration: none; font-size: .875rem; }
+.legal-toc a:hover { text-decoration: underline; }
+@media (max-width: 639px) { .legal-toc a { min-height: 44px; } }
+.anchor { display: block; position: relative; top: calc(-1 * var(--nav-h, 72px) - 16px); visibility: hidden; }
+[id^="s-"] { scroll-margin-top: calc(var(--nav-h, 72px) + 16px); }
+@media (max-width: 639px) { .hero--page .hero__art--page > .ly-piece--dg { width: 100%; height: 100%; border-radius: inherit; } }
+/* review 2, minor */
+@media (min-width: 1024px) { .nav__item:focus-within > .nav__menu { transition-delay: 0s !important; } }
+@media (max-width: 639px) {
+  main > section.band-statement .statement__text, main > section.band-statement.st-xl .statement__text, main > section.band-statement.st-l .statement__text { font-size: 1.1875rem; line-height: 1.45; }
+  main > section.band-statement .section-head + * { margin-top: var(--s-5); }
+}
+@media (max-width: 639px) { #competencies .comp-links .svc-link--row { padding-block: 12px; } #competencies .vis { min-height: 400px; } #competencies .vis > .dg { min-height: 380px; } }
+@media (max-width: 639px) { .hero--page .hero__art--page:has(.dg[data-layout="hub"]) { height: 250px; min-height: 250px; } }

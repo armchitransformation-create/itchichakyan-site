@@ -28,5 +28,5 @@ export default function init(root) {
       items[n - 1].classList.remove('is-now');
     }
     await api.wait(390);
-  }, { still: () => { root.classList.remove('is-reset'); items.forEach(i => i.classList.remove('is-now')); show(start); } });
+  }, { still: () => { root.classList.remove('is-reset'); items.forEach(i => i.classList.remove('is-now')); show(items.length); } });   // site: at rest the list is finished (Armen, 12.12)
 }

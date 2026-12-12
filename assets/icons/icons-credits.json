@@ -202,6 +202,17 @@
     "markUrl": "https://www.typescriptlang.org/"
   },
   {
+    "file": "ui-app-window.svg",
+    "icon": "ui:app-window",
+    "name": "App Window",
+    "kind": "line",
+    "source": "@iconify-json/lucide@1.2.100",
+    "author": "Lucide Contributors",
+    "licence": "ISC",
+    "url": "https://github.com/lucide-icons/lucide",
+    "trademark": false
+  },
+  {
     "file": "ui-bell-ring.svg",
     "icon": "ui:bell-ring",
     "name": "Bell Ring",
@@ -260,6 +271,17 @@
     "file": "ui-building-2.svg",
     "icon": "ui:building-2",
     "name": "Building",
+    "kind": "line",
+    "source": "@iconify-json/lucide@1.2.100",
+    "author": "Lucide Contributors",
+    "licence": "ISC",
+    "url": "https://github.com/lucide-icons/lucide",
+    "trademark": false
+  },
+  {
+    "file": "ui-calendar-x.svg",
+    "icon": "ui:calendar-x",
+    "name": "Calendar X",
     "kind": "line",
     "source": "@iconify-json/lucide@1.2.100",
     "author": "Lucide Contributors",
@@ -392,6 +414,17 @@
     "file": "ui-database.svg",
     "icon": "ui:database",
     "name": "Database",
+    "kind": "line",
+    "source": "@iconify-json/lucide@1.2.100",
+    "author": "Lucide Contributors",
+    "licence": "ISC",
+    "url": "https://github.com/lucide-icons/lucide",
+    "trademark": false
+  },
+  {
+    "file": "ui-door-open.svg",
+    "icon": "ui:door-open",
+    "name": "Door Open",
     "kind": "line",
     "source": "@iconify-json/lucide@1.2.100",
     "author": "Lucide Contributors",
@@ -557,6 +590,17 @@
     "file": "ui-mail.svg",
     "icon": "ui:mail",
     "name": "Mail",
+    "kind": "line",
+    "source": "@iconify-json/lucide@1.2.100",
+    "author": "Lucide Contributors",
+    "licence": "ISC",
+    "url": "https://github.com/lucide-icons/lucide",
+    "trademark": false
+  },
+  {
+    "file": "ui-map-pin.svg",
+    "icon": "ui:map-pin",
+    "name": "Map Pin",
     "kind": "line",
     "source": "@iconify-json/lucide@1.2.100",
     "author": "Lucide Contributors",
