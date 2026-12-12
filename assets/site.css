@@ -732,3 +732,49 @@ main > section.ground-inverse .steps-row > li > .step__t { padding-top: 3px; }
 }
 @media (max-width: 639px) { #competencies .comp-links .svc-link--row { padding-block: 12px; } #competencies .vis { min-height: 400px; } #competencies .vis > .dg { min-height: 380px; } }
 @media (max-width: 639px) { .hero--page .hero__art--page:has(.dg[data-layout="hub"]) { height: 250px; min-height: 250px; } }
+/* capabilities (Armen, 12.12): one subgroup a column, label on top, items stacked with one gap; columns top-aligned, nothing stretched */
+.cap-flow--blocks { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-7) var(--gutter); align-items: start; align-content: start; }
+@media (min-width: 640px) { .cap-flow--blocks { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .cap-flow--blocks.cap-flow--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.cap-flow--blocks > .cap-block { display: block; }
+.cap-flow--blocks .cap-group { margin: 0 0 var(--s-2); padding: 0 0 var(--s-2); border-bottom: 1px solid var(--line-strong, var(--line)); }
+.cap-flow--blocks .rows--caps { display: block; }
+.cap-flow--blocks .rows--caps > li { padding: var(--s-3) 0; }
+main > section.section .wrap > .cap-flow--blocks { flex: 0 0 auto !important; display: grid !important; }
+main > section.section.foot > .wrap:has(> .cap-flow--blocks), main > section.section.footm > .wrap:has(> .cap-flow--blocks) { justify-content: flex-start !important; }
+/* /services/ (Armen, 12.12): the seven groups as one dense grid, natural height, each group its services under it */
+main > section#list:has(.svc-cell) { height: auto !important; min-height: 0 !important; }
+main > section#list:has(.svc-cell) > .wrap > .dark-cells { flex: 0 0 auto !important; align-content: start !important; align-items: start; row-gap: var(--s-7); }
+@media (min-width: 1024px) {
+  main > section#list:has(.svc-cell) > .wrap > .dark-cells { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: var(--gutter); }
+  main > section#list:has(.svc-cell) > .wrap > .dark-cells > .svc-cell { grid-column: auto; }
+}
+@media (min-width: 640px) and (max-width: 1023px) {
+  main > section#list:has(.svc-cell) > .wrap > .dark-cells { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gutter); }
+  main > section#list:has(.svc-cell) > .wrap > .dark-cells > .svc-cell { grid-column: auto; }
+}
+main > section#list .svc-cell { scroll-margin-top: calc(var(--nav, 72px) + 24px); }
+.apps-note { margin: 0; }
+.footer__top { margin-top: var(--s-6); }
+.footer__top a { color: inherit; display: inline-flex; min-height: 44px; align-items: center; }
+/* capabilities (Armen, 12.12): natural height, no stretching to a screen */
+main > section#capabilities { height: auto !important; min-height: 0 !important; }
+
+/* ===== Owner decision 12.12 (Armen, via the coordinator): no forced screen heights on this site =====
+   every section is as tall as its content, everything sits at the top, sections keep one even padding */
+main > section:not(.hero) { height: auto !important; min-height: 0 !important; }
+main > section:not(.hero) > .wrap { height: auto !important; justify-content: flex-start !important; }
+main > section:not(.hero) > .wrap > * { flex: 0 0 auto !important; }
+main > section:not(.hero) :is(.cards, .dark-cells, .rows, .faq, .steps-row, .checks, .pack__rows, .tech-cols, .cap-flow, .cap-col, .rows--caps, .grid, .stack-4, .tech-col) { align-content: start !important; }
+main > section:not(.hero) :is(.cap-col, .checks, .pack__rows, .steps-row, .faq, .tech-col, .rows, .stack-4, div:has(> .faq)) { justify-content: flex-start !important; }
+main > section:not(.hero) .grid--top { align-items: start; }
+main > section:not(.hero) .cards { align-items: stretch !important; }
+
+/* the first screen's picture: the diagram card as tall as the diagram, in the middle of the blue frame; one pause button */
+@media (min-width: 640px) {
+  .hero__art--page > .ly-piece--dg { height: auto !important; }
+  .hero__art--page > .ly-piece--dg > .dg { height: auto !important; min-height: 0 !important; aspect-ratio: 4 / 3; }
+}
+.hero__art--page .dg-pause { display: none !important; }
+@media (min-width: 640px) { .hero__art--page > .ly-piece--dg > .dg[data-layout="lanes"] { aspect-ratio: 2.1 / 1; } .hero__art--page > .ly-piece--dg > .dg[data-layout="hub"] { aspect-ratio: 16 / 11; } }
+@media (min-width: 640px) { .hero__art--page > .ly-piece--dg > .dg[data-layout="lanes"] { aspect-ratio: 2.1 / 1 !important; } .hero__art--page > .ly-piece--dg > .dg[data-layout="hub"] { aspect-ratio: 16 / 11 !important; } }

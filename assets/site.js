@@ -37,3 +37,11 @@
     });
   });
 })();
+
+/* one pause button per picture: the frame's button also pauses the diagram inside it */
+document.addEventListener('click', e => {
+  const b = e.target.closest('.hero__art--page > .loop-pause, .hero__media > .loop-pause');
+  if (!b) return;
+  const inner = b.parentElement.querySelector('.dg-pause');
+  if (inner) inner.click();
+});
