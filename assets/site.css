@@ -808,3 +808,17 @@ main > section:not(.hero) .cards { align-items: stretch !important; }
 .mo-io--jumped .mo-io__stage { display: none !important; }
 .mo-io--jumped .wrap [style*="opacity"] { opacity: 1 !important; }
 @media (max-width: 380px) { .hero--page .hero__art--page.hero__art--ui:has(.ui-doc) { height: auto !important; min-height: 280px; } .hero--page .hero__art--page.hero__art--ui:has(.ui-doc) > * { position: relative; } }
+/* review 3-10: the closing call keeps its full height, then the footer starts after one section's gap */
+footer.closing { height: auto !important; min-height: 0 !important; }
+footer.closing > .wrap { height: auto !important; grid-template-rows: auto auto !important; }
+footer.closing > .wrap > .closing__cta { min-height: max-content !important; flex: none !important; }
+footer.closing .closing__links { margin-top: var(--s-9, 96px) !important; }
+/* narrow phones (≤370): hubs in section panels a little smaller, so their chips keep apart */
+@media (max-width: 370px) { main .vis > .dg[data-layout="hub"] { zoom: 0.84; } }
+@media (max-width: 340px) { main .vis > .dg[data-layout="hub"] { zoom: 0.76; } }
+/* review 3-18: on phones the company card sits in its frame with an even margin, the frame as tall as the card */
+@media (max-width: 639px) {
+  .hero--page .hero__art--page.hero__art--ui:has(.ui-doc) { height: auto !important; min-height: 0 !important; padding-block: var(--s-5); }
+  .hero--page .hero__art--page.hero__art--ui:has(.ui-doc) > * { position: relative; }
+}
+@media (max-width: 639px) { main > section.hero--page { min-height: 0 !important; height: auto !important; } }
